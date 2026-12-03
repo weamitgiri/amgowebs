@@ -10,6 +10,9 @@
             <div data-reveal>
                 @if (!empty($d['eyebrow']))<span class="eyebrow">{{ $d['eyebrow'] }}</span>@endif
                 <h2 class="section-title">{{ $d['heading'] ?? 'Frequently asked questions' }}</h2>
+                <div class="faq-art">
+                    <img src="{{ asset('img/illustrations/faq-help.svg') }}" width="480" height="360" loading="lazy" decoding="async" alt="Illustration of frequently asked questions shown as question-and-answer chat bubbles">
+                </div>
             </div>
             <div class="faq-list" data-reveal data-delay="1">
                 @foreach ($items as $item)

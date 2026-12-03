@@ -444,6 +444,8 @@ body::after {
    FAQ
    ============================================================ */
 .faq-split { display: grid; grid-template-columns: .8fr 1.2fr; gap: 44px; align-items: start; }
+.faq-art { margin-top: 32px; }
+.faq-art img { display: block; width: 100%; max-width: 440px; height: auto; }
 .faq-list { display: grid; gap: 12px; }
 .faq-item { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); overflow: hidden; transition: border-color .3s; }
 .faq-item.open { border-color: rgba(0, 229, 255, .35); }

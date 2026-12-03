@@ -19,7 +19,6 @@
         'whatsapp-omnichannel' => ['whatsapp-omnichannel.svg', 'Omnichannel messaging illustration with WhatsApp, email and chat flowing into one shared inbox', 480, 360],
         'custom-web-applications' => ['custom-web-apps.svg', 'Custom web application illustration of a dashboard with components, charts and panels', 480, 360],
         'api-integration' => ['api-integration.svg', 'API integration illustration of separate tools connected through a central hub with data flowing between them', 480, 360],
-        'faq' => ['faq-help.svg', 'FAQ and help illustration with question-and-answer chat bubbles and an open help panel', 480, 360],
     ][$page->slug] ?? null;
 @endphp
 @section('content')
