@@ -14,10 +14,11 @@ class PackageController extends Controller
     public function index(SeoService $seo): View
     {
         $packages = Package::published()->ordered()->with('features')->get();
-        $page = Page::where('slug', 'pricing')->first();
+        $page = Page::where('slug', 'pricing')->with('sections')->first();
 
         return view('site.pricing', [
             'packages' => $packages,
+            'page' => $page,
             'seo' => $seo->resolve($page),
         ]);
     }

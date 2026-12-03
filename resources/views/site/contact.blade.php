@@ -179,4 +179,6 @@
         </div>
     </div>
 </section>
+
+@include('partials.site.sections.faq', ['data' => $page?->sectionData('faq') ?? []])
 @endsection

@@ -61,6 +61,8 @@
     </div>
 </section>
 
+@include('partials.site.sections.faq', ['data' => $page?->sectionData('faq') ?? []])
+
 <section class="section section--tight">
     <div class="container">
         <div class="cta-band" data-reveal>

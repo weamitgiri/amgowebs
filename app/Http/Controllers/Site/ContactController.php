@@ -14,11 +14,12 @@ class ContactController extends Controller
 {
     public function index(Request $request, SeoService $seo): View
     {
-        $page = Page::where('slug', 'contact')->first();
+        $page = Page::where('slug', 'contact')->with('sections')->first();
         $packages = Package::published()->ordered()->get();
 
         return view('site.contact', [
             'packages' => $packages,
+            'page' => $page,
             'selectedPackageId' => optional($packages->firstWhere('slug', $request->query('package')))->id,
             'countries' => LeadOptions::countries(),
             'websiteTypes' => LeadOptions::websiteTypes(),
