@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="API integration illustration: separate tools connected through a central hub with data flowing between them">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#00e5ff" stop-opacity="0.3"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.flow{stroke-dasharray:5 9;animation:fl 1.3s linear infinite}@keyframes fl{to{stroke-dashoffset:-28}}.pulse{animation:pl 2.4s ease-in-out infinite;transform-origin:center}@keyframes pl{0%,100%{opacity:.5;transform:scale(1)}50%{opacity:1;transform:scale(1.15)}}@media (prefers-reduced-motion:reduce){.flow,.pulse{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="180" r="180" fill="url(#glow)"/>
+  <!-- connectors from hub to nodes -->
+  <g fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round">
+    <path class="flow" d="M240 180 L112 100"/>
+    <path class="flow" d="M240 180 L112 260"/>
+    <path class="flow" d="M240 180 L368 100"/>
+    <path class="flow" d="M240 180 L368 260"/>
+  </g>
+  <!-- endpoint nodes -->
+  <g filter="url(#soft)">
+    <g><rect x="60" y="74" width="92" height="52" rx="12" fill="#141834" stroke="rgba(255,255,255,.12)"/><rect x="76" y="90" width="20" height="20" rx="5" fill="rgba(108,92,255,.4)"/><rect x="104" y="90" width="34" height="7" rx="3.5" fill="rgba(255,255,255,.26)"/><rect x="104" y="103" width="24" height="6" rx="3" fill="rgba(255,255,255,.14)"/></g>
+    <g><rect x="60" y="234" width="92" height="52" rx="12" fill="#141834" stroke="rgba(255,255,255,.12)"/><rect x="76" y="250" width="20" height="20" rx="5" fill="rgba(255,61,154,.4)"/><rect x="104" y="250" width="34" height="7" rx="3.5" fill="rgba(255,255,255,.26)"/><rect x="104" y="263" width="24" height="6" rx="3" fill="rgba(255,255,255,.14)"/></g>
+    <g><rect x="328" y="74" width="92" height="52" rx="12" fill="#141834" stroke="rgba(255,255,255,.12)"/><rect x="344" y="90" width="20" height="20" rx="5" fill="rgba(0,229,255,.4)"/><rect x="372" y="90" width="34" height="7" rx="3.5" fill="rgba(255,255,255,.26)"/><rect x="372" y="103" width="24" height="6" rx="3" fill="rgba(255,255,255,.14)"/></g>
+    <g><rect x="328" y="234" width="92" height="52" rx="12" fill="#141834" stroke="rgba(255,255,255,.12)"/><rect x="344" y="250" width="20" height="20" rx="5" fill="rgba(34,197,94,.45)"/><rect x="372" y="250" width="34" height="7" rx="3.5" fill="rgba(255,255,255,.26)"/><rect x="372" y="263" width="24" height="6" rx="3" fill="rgba(255,255,255,.14)"/></g>
+  </g>
+  <!-- flowing data dots -->
+  <g><circle class="pulse" cx="176" cy="140" r="4" fill="#00e5ff"/><circle class="pulse" cx="176" cy="220" r="4" fill="#ff3d9a" style="animation-delay:.6s"/><circle class="pulse" cx="304" cy="140" r="4" fill="#6c5cff" style="animation-delay:.3s"/><circle class="pulse" cx="304" cy="220" r="4" fill="#22c55e" style="animation-delay:.9s"/></g>
+  <!-- central API hub -->
+  <g filter="url(#soft)">
+    <circle cx="240" cy="180" r="50" fill="#0e1126" stroke="rgba(255,255,255,.12)"/>
+    <circle cx="240" cy="180" r="50" fill="url(#g)" opacity="0.12"/>
+    <text x="240" y="176" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="url(#g)">{ }</text>
+    <text x="240" y="202" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="12" font-weight="700" fill="#a6abcb">API</text>
+  </g>
+</svg>

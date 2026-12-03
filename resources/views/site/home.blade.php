@@ -91,6 +91,25 @@
     </div>
 </section>
 
+<!-- BEYOND WEBSITES -->
+<section class="section section--tight">
+    <div class="container">
+        <div class="section-head center" data-reveal>
+            <span class="eyebrow eyebrow--violet">Beyond Websites</span>
+            <h2 class="section-title">Automation, AI and software that scale with you</h2>
+            <p class="section-sub">A website is just the start. We also build the automation, AI and custom software that help growing businesses save time, capture more leads and serve customers around the clock.</p>
+        </div>
+        <div class="feature-grid">
+            <a href="{{ url('/business-automation') }}" class="feature feature--link" data-reveal data-delay="1"><div class="ic" data-icon="bolt" data-size="26"></div><h3>Business Automation</h3><p>Automate forms, follow-ups and workflows so your team spends time on real work, not busywork.</p><span class="feature-more">Learn more <span class="ico" data-icon="arrow"></span></span></a>
+            <a href="{{ url('/ai-agents-chatbots') }}" class="feature feature--link" data-reveal data-delay="2"><div class="ic" data-icon="share" data-size="26"></div><h3>AI Agents &amp; Chatbots</h3><p>Smart assistants that answer customers instantly, qualify leads and book enquiries 24/7.</p><span class="feature-more">Learn more <span class="ico" data-icon="arrow"></span></span></a>
+            <a href="{{ url('/crm-development') }}" class="feature feature--link" data-reveal data-delay="3"><div class="ic" data-icon="users" data-size="26"></div><h3>CRM Development</h3><p>Track leads, deals and customers in one place with a CRM shaped around how you work.</p><span class="feature-more">Learn more <span class="ico" data-icon="arrow"></span></span></a>
+            <a href="{{ url('/whatsapp-omnichannel') }}" class="feature feature--link" data-reveal data-delay="4"><div class="ic" data-icon="whatsapp" data-size="26"></div><h3>WhatsApp &amp; Omnichannel</h3><p>Reach customers on WhatsApp, email and chat from one shared inbox with automated replies.</p><span class="feature-more">Learn more <span class="ico" data-icon="arrow"></span></span></a>
+            <a href="{{ url('/custom-web-applications') }}" class="feature feature--link" data-reveal data-delay="1"><div class="ic" data-icon="layout" data-size="26"></div><h3>Custom Web Apps</h3><p>Dashboards, portals and internal tools built to fit your exact process — not off-the-shelf software.</p><span class="feature-more">Learn more <span class="ico" data-icon="arrow"></span></span></a>
+            <a href="{{ url('/api-integration') }}" class="feature feature--link" data-reveal data-delay="2"><div class="ic" data-icon="code" data-size="26"></div><h3>API Integration</h3><p>Connect your site and tools to payment, messaging, CRM and third-party systems that talk to each other.</p><span class="feature-more">Learn more <span class="ico" data-icon="arrow"></span></span></a>
+        </div>
+    </div>
+</section>
+
 <!-- STATS -->
 @include('partials.site.sections.stats', ['data' => [
     'eyebrow' => 'By the Numbers',

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="AI agents illustration: an AI assistant chatting with a customer and answering instantly">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#00e5ff" stop-opacity="0.3"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.dot{animation:dt 1.4s ease-in-out infinite}.dot2{animation:dt 1.4s ease-in-out .2s infinite}.dot3{animation:dt 1.4s ease-in-out .4s infinite}@keyframes dt{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}.ring{animation:pl 2.6s ease-in-out infinite;transform-origin:center}@keyframes pl{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.9;transform:scale(1.12)}}@media (prefers-reduced-motion:reduce){.dot,.dot2,.dot3,.ring{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="180" r="180" fill="url(#glow)"/>
+  <!-- chat window -->
+  <g filter="url(#soft)">
+    <rect x="96" y="60" width="288" height="240" rx="18" fill="#0e1126" stroke="rgba(255,255,255,.1)"/>
+    <rect x="96" y="60" width="288" height="44" rx="18" fill="#141834"/><rect x="96" y="86" width="288" height="18" fill="#141834"/>
+    <circle cx="122" cy="82" r="12" fill="url(#g)"/>
+    <path d="M117 82 a5 5 0 0 1 10 0 M122 77 v-3" fill="none" stroke="#05060f" stroke-width="2" stroke-linecap="round"/>
+    <rect x="142" y="76" width="90" height="9" rx="4.5" fill="rgba(255,255,255,.3)"/>
+    <circle class="ring" cx="360" cy="82" r="6" fill="#22c55e"/>
+    <!-- user bubble (right) -->
+    <rect x="196" y="124" width="160" height="38" rx="12" fill="#1b2142"/>
+    <rect x="212" y="136" width="110" height="7" rx="3.5" fill="rgba(255,255,255,.3)"/>
+    <rect x="212" y="148" width="70" height="7" rx="3.5" fill="rgba(255,255,255,.18)"/>
+    <!-- AI bubble (left) -->
+    <rect x="120" y="176" width="190" height="52" rx="12" fill="url(#g)" opacity="0.16"/>
+    <rect x="120" y="176" width="190" height="52" rx="12" fill="none" stroke="rgba(0,229,255,.4)"/>
+    <rect x="136" y="190" width="150" height="7" rx="3.5" fill="rgba(255,255,255,.4)"/>
+    <rect x="136" y="203" width="120" height="7" rx="3.5" fill="rgba(255,255,255,.26)"/>
+    <rect x="136" y="214" width="80" height="6" rx="3" fill="rgba(255,255,255,.2)"/>
+    <!-- typing indicator -->
+    <rect x="120" y="244" width="70" height="28" rx="14" fill="#1b2142"/>
+    <circle class="dot" cx="140" cy="258" r="4" fill="#00e5ff"/>
+    <circle class="dot2" cx="155" cy="258" r="4" fill="#00e5ff"/>
+    <circle class="dot3" cx="170" cy="258" r="4" fill="#00e5ff"/>
+  </g>
+  <!-- AI badge -->
+  <g filter="url(#soft)">
+    <circle cx="384" cy="250" r="40" fill="#141834" stroke="rgba(255,255,255,.14)"/>
+    <circle class="ring" cx="384" cy="250" r="40" fill="none" stroke="url(#g)" stroke-width="2"/>
+    <text x="384" y="258" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="22" font-weight="800" fill="url(#g)">AI</text>
+  </g>
+  <!-- spark -->
+  <path d="M150 54 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#ff3d9a" opacity="0.9"/>
+</svg>

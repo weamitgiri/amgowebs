@@ -473,7 +473,7 @@ body::after {
 .footer-marquee .marquee-track span { -webkit-text-stroke: 1px rgba(255, 255, 255, .18); color: transparent; font-size: clamp(26px, 4vw, 46px); }
 .footer-marquee .marquee-track span::after { color: var(--violet); }
 .site-footer { background: var(--bg-4); border-top: 1px solid var(--line); padding-top: 64px; }
-.footer-top { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+.footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1.1fr 1.1fr 1.2fr; gap: 36px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
 .footer-brand .brand { font-size: 24px; margin-bottom: 16px; }
 .footer-brand p { font-size: 14.5px; color: var(--muted); max-width: 320px; }
 .footer-contact { margin-top: 22px; display: grid; gap: 12px; }

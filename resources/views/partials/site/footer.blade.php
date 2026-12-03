@@ -55,6 +55,18 @@
                 </ul>
             </div>
 
+            <div class="footer-col">
+                <h5>Automation &amp; Software</h5>
+                <ul>
+                    <li><a href="{{ url('/business-automation') }}">Business Automation</a></li>
+                    <li><a href="{{ url('/ai-agents-chatbots') }}">AI Agents &amp; Chatbots</a></li>
+                    <li><a href="{{ url('/crm-development') }}">CRM Development</a></li>
+                    <li><a href="{{ url('/whatsapp-omnichannel') }}">WhatsApp &amp; Omnichannel</a></li>
+                    <li><a href="{{ url('/custom-web-applications') }}">Custom Web Apps</a></li>
+                    <li><a href="{{ url('/api-integration') }}">API Integration</a></li>
+                </ul>
+            </div>
+
             <div class="footer-col footer-contact-col">
                 <h5>Get in touch</h5>
                 <div class="footer-contact">

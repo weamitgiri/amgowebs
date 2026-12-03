@@ -51,12 +51,6 @@ class SitemapController extends Controller
             $urls[] = ['loc' => route('blog.show', $post->slug), 'priority' => '0.7', 'lastmod' => $post->updated_at];
         }
 
-        // Careers index + published job openings
-        $urls[] = ['loc' => route('careers.index'), 'priority' => '0.6'];
-        foreach (\App\Models\JobOpening::published()->get() as $job) {
-            $urls[] = ['loc' => route('careers.show', $job->slug), 'priority' => '0.6', 'lastmod' => $job->updated_at];
-        }
-
         // De-duplicate by URL (e.g. the Blog CMS page and the blog index route),
         // keeping the first (higher-priority) occurrence.
         $urls = collect($urls)->unique('loc')->values()->all();

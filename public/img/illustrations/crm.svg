@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="CRM illustration: a sales pipeline with contact cards and deal stages">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#6c5cff" stop-opacity="0.3"/><stop offset="1" stop-color="#6c5cff" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.float{animation:f 5.5s ease-in-out infinite}@keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@media (prefers-reduced-motion:reduce){.float{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="180" r="180" fill="url(#glow)"/>
+  <!-- pipeline board -->
+  <g filter="url(#soft)">
+    <rect x="70" y="70" width="340" height="224" rx="18" fill="#0e1126" stroke="rgba(255,255,255,.1)"/>
+    <rect x="70" y="70" width="340" height="40" rx="18" fill="#141834"/><rect x="70" y="94" width="340" height="16" fill="#141834"/>
+    <rect x="90" y="83" width="80" height="12" rx="6" fill="url(#g)"/>
+    <!-- column headers -->
+    <g font-family="Manrope,Arial,sans-serif" font-size="10" fill="#a6abcb">
+      <text x="110" y="134">LEADS</text><text x="210" y="134">QUALIFIED</text><text x="320" y="134">WON</text>
+    </g>
+    <!-- column 1 -->
+    <rect x="90" y="142" width="96" height="40" rx="8" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+    <circle cx="108" cy="162" r="9" fill="#6c5cff"/><rect x="124" y="156" width="48" height="6" rx="3" fill="rgba(255,255,255,.26)"/><rect x="124" y="166" width="32" height="5" rx="2.5" fill="rgba(255,255,255,.14)"/>
+    <rect x="90" y="190" width="96" height="40" rx="8" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+    <circle cx="108" cy="210" r="9" fill="#00e5ff"/><rect x="124" y="204" width="48" height="6" rx="3" fill="rgba(255,255,255,.26)"/><rect x="124" y="214" width="32" height="5" rx="2.5" fill="rgba(255,255,255,.14)"/>
+    <!-- column 2 -->
+    <rect x="196" y="142" width="96" height="40" rx="8" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+    <circle cx="214" cy="162" r="9" fill="#ff3d9a"/><rect x="230" y="156" width="48" height="6" rx="3" fill="rgba(255,255,255,.26)"/><rect x="230" y="166" width="32" height="5" rx="2.5" fill="rgba(255,255,255,.14)"/>
+    <g class="float"><rect x="196" y="190" width="96" height="40" rx="8" fill="#141834" stroke="rgba(0,229,255,.4)"/><circle cx="214" cy="210" r="9" fill="#22c55e"/><rect x="230" y="204" width="48" height="6" rx="3" fill="rgba(255,255,255,.3)"/><rect x="230" y="214" width="32" height="5" rx="2.5" fill="rgba(255,255,255,.16)"/></g>
+    <!-- column 3 won -->
+    <rect x="302" y="142" width="90" height="88" rx="10" fill="rgba(34,197,94,.1)" stroke="rgba(34,197,94,.3)"/>
+    <circle cx="347" cy="176" r="18" fill="rgba(34,197,94,.18)"/>
+    <path d="M339 176 l6 6 l10 -12" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="347" y="212" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="13" font-weight="700" fill="#22c55e">Deal won</text>
+    <!-- progress bar -->
+    <rect x="90" y="250" width="302" height="10" rx="5" fill="#0b0e22"/>
+    <rect x="90" y="250" width="210" height="10" rx="5" fill="url(#g)"/>
+  </g>
+</svg>

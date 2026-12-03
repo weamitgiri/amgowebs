@@ -122,7 +122,7 @@ class PageSeeder extends Seeder
                         'body' => '<p>We started with a simple belief: every small business deserves a professional website without the mystery pricing, the endless upsells, or the monthly lock-in. For years, getting a decent website meant either wrestling with a clunky DIY builder or paying an agency several thousand dollars for work you never really understood — or owned.</p>'
                             .'<p>We do things differently. We design and build fast, mobile-ready, search-friendly websites at <a href="/pricing">clear fixed prices</a>, hand them over in full, and stick around to help afterwards. No retainers you can\'t escape. No surprise invoices. No code you\'re not allowed to touch.</p>'
                             .'<h3>A real team behind your project</h3>'
-                            .'<p>We\'re a growing studio of 50+ developers, designers and specialists working remotely across time zones. That means we can match the right people to your project, keep delivery fast, and give you a real point of contact — not an anonymous queue. We\'re also <a href="/careers">hiring</a> as we grow.</p>'
+                            .'<p>We\'re a growing studio of 50+ developers, designers and specialists working remotely across time zones. That means we can match the right people to your project, keep delivery fast, and give you a real point of contact — not an anonymous queue. Our team keeps growing as demand for our work grows.</p>'
                             .'<h3>Who we work with</h3>'
                             .'<p>We partner with founders, freelancers, local service businesses, consultants and small teams all over the world — from North America and Europe to Asia, the Middle East, Africa and Oceania. Whether you need a simple 5-page brochure site or a 20-page business website with a blog, we match the work to your goals and your budget — and tell you honestly when you need less than you think.</p>'
                             .'<h3>Affordable is not the same as cheap</h3>'
@@ -160,7 +160,7 @@ class PageSeeder extends Seeder
                             ['question' => 'Do you work with small businesses and startups?', 'answer' => 'Yes — that is who we are built for. We partner with founders, freelancers, local service businesses, consultants and small teams, and match the work to your goals and budget.'],
                             ['question' => 'Will I talk to a real person?', 'answer' => 'Yes. You deal directly with the people working on your site, before and after launch — no call-centre scripts and no anonymous ticket queue.'],
                             ['question' => 'Do I own the website you build?', 'answer' => 'Completely. You own the website, its code and all content, and you can host it anywhere you like. There is no lock-in and no monthly fee to keep it online.'],
-                            ['question' => 'Are you hiring?', 'answer' => 'Yes, we are growing. You can see current openings on our careers page and get in touch if you would like to join the team.'],
+                            ['question' => 'Do you offer more than just websites?', 'answer' => 'Yes. Alongside web design and development we build business automation, AI agents and chatbots, CRM solutions, WhatsApp and omnichannel messaging, custom web apps and API integrations — so we can grow with your business as your needs expand.'],
                             ['question' => 'How do I start a project with you?', 'answer' => 'Share your requirements through our short project form. We reply quickly with a free quote and a 15-minute review call to confirm scope, timeline and a fixed price.'],
                         ],
                     ]],
@@ -171,18 +171,18 @@ class PageSeeder extends Seeder
             [
                 'title' => 'Services',
                 'slug' => 'services',
-                'excerpt' => 'Web design, development, e-commerce, redesigns, on-page SEO and ongoing care — everything to launch and grow online.',
+                'excerpt' => 'Web design, development, e-commerce, SEO, business automation, AI agents, CRM, WhatsApp and custom web apps — everything to launch and grow online.',
                 'seo' => [
-                    'title' => 'Web Design, Development & SEO Services',
-                    'description' => 'Professional website design, development, e-commerce, redesigns, on-page SEO and ongoing support — built for small businesses at affordable fixed prices.',
-                    'focus_keyword' => 'web design services',
+                    'title' => 'Web Design, Development, Automation, AI & SEO Services',
+                    'description' => 'Professional website design, development, e-commerce, SEO, business automation, AI agents and chatbots, CRM, WhatsApp omnichannel and custom web apps — for businesses worldwide at affordable prices.',
+                    'focus_keyword' => 'web design and development services',
                 ],
                 'sections' => [
                     ['type' => 'richtext', 'data' => [
                         'eyebrow' => 'Our Services',
                         'heading' => 'Websites and web services that grow your business',
                         'width' => 'normal',
-                        'body' => '<p>From your first business website to a full e-commerce store or a long-overdue redesign, we offer the services small businesses actually need — nothing padded, nothing you won\'t use. Every engagement is quoted at a clear fixed price, and every website we build is responsive, fast and SEO-ready. Explore each service below, see the <a href="/industries">industries we work with</a>, <a href="/pricing">compare our packages</a>, or <a href="/contact">tell us your goals</a>.</p>',
+                        'body' => '<p>From your first business website to a full e-commerce store, we offer the services small businesses actually need — nothing padded, nothing you won\'t use. And as your business grows, we grow with you: beyond web design and development we build <a href="/business-automation">business automation</a>, <a href="/ai-agents-chatbots">AI agents and chatbots</a>, <a href="/crm-development">CRM systems</a>, <a href="/whatsapp-omnichannel">WhatsApp and omnichannel messaging</a>, <a href="/custom-web-applications">custom web applications</a> and <a href="/api-integration">API integrations</a>. Every engagement is quoted at a clear fixed price, and everything we build is fast, responsive and SEO-ready. Explore each service below, see the <a href="/industries">industries we work with</a>, <a href="/pricing">compare our packages</a>, or <a href="/contact">tell us your goals</a>.</p>',
                     ]],
                     ['type' => 'features', 'data' => [
                         'eyebrow' => 'What We Do',
@@ -194,6 +194,12 @@ class PageSeeder extends Seeder
                             ['icon' => 'layout', 'title' => 'Website Redesign', 'text' => 'Refresh an outdated or slow site into a modern, high-converting presence — without losing your SEO.', 'href' => '/website-redesign'],
                             ['icon' => 'search', 'title' => 'On-Page & Technical SEO', 'text' => 'Titles, meta tags, clean URLs, schema and fast load times so Google can find and rank you.', 'href' => '/seo-services'],
                             ['icon' => 'shield', 'title' => 'Care & Support', 'text' => 'Updates, fixes, backups and friendly help after launch, so your site stays fast and secure.', 'href' => '/website-maintenance'],
+                            ['icon' => 'bolt', 'title' => 'Business Automation', 'text' => 'Automate repetitive tasks, forms, follow-ups and workflows so your team spends time on real work.', 'href' => '/business-automation'],
+                            ['icon' => 'share', 'title' => 'AI Agents & Chatbots', 'text' => 'Smart assistants that answer customers instantly, qualify leads and book enquiries around the clock.', 'href' => '/ai-agents-chatbots'],
+                            ['icon' => 'users', 'title' => 'CRM Development', 'text' => 'Track leads, deals and customers in one place with a CRM shaped around how your business actually works.', 'href' => '/crm-development'],
+                            ['icon' => 'whatsapp', 'title' => 'WhatsApp & Omnichannel', 'text' => 'Reach customers on WhatsApp, email and chat from one shared inbox with automated replies.', 'href' => '/whatsapp-omnichannel'],
+                            ['icon' => 'layout', 'title' => 'Custom Web Applications', 'text' => 'Dashboards, portals and internal tools built to fit your exact process — not off-the-shelf software.', 'href' => '/custom-web-applications'],
+                            ['icon' => 'code', 'title' => 'API Integration', 'text' => 'Connect your website and tools to payment, messaging, CRM and third-party systems that talk to each other.', 'href' => '/api-integration'],
                         ],
                     ]],
                     ['type' => 'pricing', 'data' => [
@@ -608,6 +614,300 @@ class PageSeeder extends Seeder
                             ['question' => 'Will my site show up in local and Google Maps searches?', 'answer' => 'We set up the local SEO basics that help you appear for nearby searches, and we can guide you on your Google Business Profile. See our blog guide on local SEO for the essentials.'],
                             ['question' => 'Does website speed affect SEO?', 'answer' => 'Yes. Core Web Vitals — which measure loading, interactivity and visual stability — are a genuine ranking factor and strongly affect conversions, so we build every site to be fast and stable.'],
                             ['question' => 'Can you improve SEO on my existing website?', 'answer' => 'Yes. We can review your current site, fix technical issues and set up the on-page foundations, even if we did not originally build it. Tell us your site and goals and we will advise honestly.'],
+                        ],
+                    ]],
+                ],
+            ],
+
+            // ---------------------------------------------------------------- BUSINESS AUTOMATION
+            [
+                'title' => 'Business Automation',
+                'slug' => 'business-automation',
+                'excerpt' => 'Automate repetitive tasks and connect your tools so your business runs itself — fewer manual steps, fewer errors, more time back.',
+                'seo' => [
+                    'title' => 'Business Automation Services — Save Time & Cut Errors',
+                    'description' => 'Automate repetitive work, connect your apps and streamline workflows with custom business automation. Save hours every week and reduce costly manual errors.',
+                    'focus_keyword' => 'business automation services',
+                ],
+                'sections' => [
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Business Automation',
+                        'heading' => 'Let software handle the repetitive work',
+                        'width' => 'normal',
+                        'body' => '<p>Every business has tasks that eat hours and add nothing: copying data between apps, chasing follow-ups, sending the same reports, re-typing orders. Business automation hands those jobs to software so they happen instantly, accurately and on their own — freeing your team for work that actually grows the business.</p>'
+                            .'<p>We map your current process, find the biggest time-drains, and build reliable automations around the tools you already use. Tell us where your day disappears and we will show you what can run itself — <a href="/contact">request a free quote</a>.</p>',
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'What We Automate',
+                        'heading' => 'Automation that pays for itself',
+                        'items' => [
+                            ['icon' => 'bolt', 'title' => 'Workflow Automation', 'text' => 'Automate multi-step processes so tasks happen on their own, in the right order, every time.'],
+                            ['icon' => 'share', 'title' => 'App & Tool Integration', 'text' => 'Connect the apps you already use so data flows between them without manual copying.'],
+                            ['icon' => 'gauge', 'title' => 'Automated Reports & Alerts', 'text' => 'Get the numbers and notifications you need, generated and delivered automatically.'],
+                            ['icon' => 'layout', 'title' => 'Data Entry & Sync', 'text' => 'Stop re-typing data — records are created and kept in sync across your systems.'],
+                            ['icon' => 'clock', 'title' => 'Scheduling & Reminders', 'text' => 'Automatic reminders, follow-ups and scheduled tasks so nothing slips through.'],
+                            ['icon' => 'trending', 'title' => 'Scales With You', 'text' => 'Start with one process and add more as you grow — your automations grow too.'],
+                        ],
+                    ]],
+                    ['type' => 'faq', 'data' => [
+                        'eyebrow' => 'Automation FAQ',
+                        'heading' => 'Common questions about business automation',
+                        'items' => [
+                            ['question' => 'What is business automation?', 'answer' => 'Using software to handle repetitive manual tasks — like data entry, follow-ups, reports and syncing between apps — so your team spends time on work that matters instead.'],
+                            ['question' => 'What kinds of tasks can you automate?', 'answer' => 'Lead follow-ups, invoicing, data entry, report generation, reminders, file handling, and moving data between your website, CRM, spreadsheets and other tools.'],
+                            ['question' => 'Which tools can you connect?', 'answer' => 'We work with popular platforms and automation tools, such as Zapier, Make and direct APIs, to connect the apps you already use.'],
+                            ['question' => 'Will automation replace my staff?', 'answer' => 'No. It removes the boring, repetitive parts of the day so your team can focus on customers and higher-value work.'],
+                            ['question' => 'How much time can automation save?', 'answer' => 'It varies, but many businesses save several hours a week per process. We identify the highest-impact tasks first so you see a return quickly.'],
+                            ['question' => 'Is it safe and reliable?', 'answer' => 'Yes. We build with error handling, logging and alerts so you know automations are running and get notified if anything ever needs attention.'],
+                            ['question' => 'How much does automation cost?', 'answer' => 'It depends on the number and complexity of workflows. We scope your needs and agree a clear fixed price before starting.'],
+                            ['question' => 'Can you automate my existing website or CRM?', 'answer' => 'Usually yes. Tell us which tools you use and we will map out exactly what can be automated.'],
+                            ['question' => 'How long does it take to set up?', 'answer' => 'Simple automations can be live in days; larger, multi-step workflows take longer. We confirm a timeline up front.'],
+                            ['question' => 'How do I get started?', 'answer' => 'Share your current process and the tasks that eat your time. We will recommend the best automations and give you a fixed price.'],
+                        ],
+                    ]],
+                ],
+            ],
+
+            // ---------------------------------------------------------------- AI AGENTS & CHATBOTS
+            [
+                'title' => 'AI Agents & Chatbots',
+                'slug' => 'ai-agents-chatbots',
+                'excerpt' => 'Custom AI agents and chatbots that answer questions, capture leads and support customers 24/7 — on your website and messaging channels.',
+                'seo' => [
+                    'title' => 'AI Agents & Chatbot Development — 24/7 Support & Leads',
+                    'description' => 'Custom AI agents and chatbots that handle FAQs, qualify leads and support customers around the clock — trained on your business and integrated with your tools.',
+                    'focus_keyword' => 'AI chatbot development',
+                ],
+                'sections' => [
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'AI Agents & Chatbots',
+                        'heading' => 'AI assistants that work around the clock',
+                        'width' => 'normal',
+                        'body' => '<p>Most enquiries come in when you are busy or asleep — and a slow reply is a lost customer. A custom AI agent answers instantly, 24/7, in natural language: it handles common questions, qualifies visitors, captures leads and books calls, then hands over to a human when it matters.</p>'
+                            .'<p>We train your agent on your own services, pricing and documents so it gives accurate, on-brand answers — not generic replies — and connect it to your website and messaging channels. <a href="/contact">Tell us what you want it to handle</a> and we will propose a plan.</p>',
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'What You Get',
+                        'heading' => 'A smart assistant for sales and support',
+                        'items' => [
+                            ['icon' => 'star', 'title' => 'Trained on Your Business', 'text' => 'Answers from your services, pricing and docs — accurate and on-brand, not generic replies.'],
+                            ['icon' => 'target', 'title' => '24/7 Lead Capture', 'text' => 'Qualifies visitors and collects their details around the clock, even while you sleep.'],
+                            ['icon' => 'phone', 'title' => 'Website & Channel Chatbots', 'text' => 'Deploy on your website and messaging channels for instant, consistent answers.'],
+                            ['icon' => 'users', 'title' => 'Smooth Human Handoff', 'text' => 'Hands over to you or your team when a real person is needed — no dead ends.'],
+                            ['icon' => 'map', 'title' => 'Multilingual', 'text' => 'Chats with customers in multiple languages, perfect for a global audience.'],
+                            ['icon' => 'shield', 'title' => 'Secure & Private', 'text' => 'Built with privacy in mind, connecting only the data the agent needs to do its job.'],
+                        ],
+                    ]],
+                    ['type' => 'faq', 'data' => [
+                        'eyebrow' => 'AI FAQ',
+                        'heading' => 'Common questions about AI agents',
+                        'items' => [
+                            ['question' => 'What is an AI agent or chatbot?', 'answer' => 'A smart assistant on your website or channels that understands questions in natural language and answers instantly, around the clock.'],
+                            ['question' => 'Will it be trained on my business?', 'answer' => 'Yes. We train it on your services, pricing, FAQs and documents so it answers accurately, rather than giving generic responses.'],
+                            ['question' => 'Can it capture leads?', 'answer' => 'Yes. It can qualify visitors, collect their details and pass hot leads straight to you or into your CRM.'],
+                            ['question' => 'What happens if it cannot answer something?', 'answer' => 'It hands over to a human smoothly, and can take a message or book a call when you are offline, so no enquiry is lost.'],
+                            ['question' => 'Which channels can it work on?', 'answer' => 'Your website, and messaging channels such as WhatsApp and Messenger, depending on your setup and goals.'],
+                            ['question' => 'Does it support multiple languages?', 'answer' => 'Yes. It can chat with customers in several languages, which is ideal if you serve a global audience.'],
+                            ['question' => 'Is my data secure?', 'answer' => 'Yes. We follow privacy best practices and connect only the data the agent needs to do its job.'],
+                            ['question' => 'Will it sound robotic?', 'answer' => 'No. We tune the tone to match your brand so the agent feels helpful and human.'],
+                            ['question' => 'How much does an AI agent cost?', 'answer' => 'It depends on scope and the channels and integrations you need. We agree a fixed price after understanding your goals.'],
+                            ['question' => 'How do I get started?', 'answer' => 'Tell us what you want the agent to handle — support, sales or both — and we will propose a plan and a price.'],
+                        ],
+                    ]],
+                ],
+            ],
+
+            // ---------------------------------------------------------------- CRM DEVELOPMENT
+            [
+                'title' => 'CRM Development & Integration',
+                'slug' => 'crm-development',
+                'excerpt' => 'Set up, customise or connect a CRM so every lead and customer is tracked, followed up and never lost.',
+                'seo' => [
+                    'title' => 'CRM Development & Integration — Never Lose a Lead',
+                    'description' => 'CRM setup, customisation and integration that captures every lead, automates follow-ups and gives you one clear view of your customers and sales pipeline.',
+                    'focus_keyword' => 'CRM development and integration',
+                ],
+                'sections' => [
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'CRM Solutions',
+                        'heading' => 'One clear view of every lead and customer',
+                        'width' => 'normal',
+                        'body' => '<p>If leads live in your inbox, a notebook and three different apps, some of them are quietly slipping away. A well-set-up CRM puts every lead, customer and conversation in one place, reminds you to follow up, and shows you exactly where each deal stands.</p>'
+                            .'<p>We set up a new CRM or improve the one you have, connect it to your website so enquiries arrive automatically, and automate the follow-ups that win business. <a href="/contact">Tell us how you handle leads today</a> and we will design a setup that fixes the gaps.</p>',
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'What You Get',
+                        'heading' => 'A CRM that your team will actually use',
+                        'items' => [
+                            ['icon' => 'layout', 'title' => 'CRM Setup & Customisation', 'text' => 'A new CRM or a tune-up of your current one, shaped around how you actually sell.'],
+                            ['icon' => 'target', 'title' => 'Lead Capture From Your Site', 'text' => 'Website enquiries land in your CRM instantly, with no manual entry.'],
+                            ['icon' => 'trending', 'title' => 'Pipeline & Deal Tracking', 'text' => 'See every opportunity and its stage at a glance, so nothing stalls or gets forgotten.'],
+                            ['icon' => 'clock', 'title' => 'Automated Follow-ups', 'text' => 'Reminders and email sequences so every lead is followed up on time.'],
+                            ['icon' => 'share', 'title' => 'Integrations', 'text' => 'Connect email, calendar, WhatsApp, invoicing and more to your CRM.'],
+                            ['icon' => 'gauge', 'title' => 'Reports & Dashboards', 'text' => 'Clear dashboards that show what is working and where deals are won or lost.'],
+                        ],
+                    ]],
+                    ['type' => 'faq', 'data' => [
+                        'eyebrow' => 'CRM FAQ',
+                        'heading' => 'Common questions about CRM',
+                        'items' => [
+                            ['question' => 'What is a CRM and do I need one?', 'answer' => 'A CRM keeps every lead, customer and conversation in one place. If leads slip through the cracks or follow-ups get missed, you need one.'],
+                            ['question' => 'Do you set up a new CRM or use my existing one?', 'answer' => 'Either. We can set up a new CRM or customise and improve the one you already have.'],
+                            ['question' => 'Can leads from my website go into the CRM automatically?', 'answer' => 'Yes. We connect your website forms so every enquiry lands in your CRM instantly, with no manual entry.'],
+                            ['question' => 'Can you automate follow-ups?', 'answer' => 'Yes. We set up automated reminders, emails and sequences so no lead is forgotten.'],
+                            ['question' => 'Will I see my sales pipeline clearly?', 'answer' => 'Yes. We set up pipeline and deal views so you can see every opportunity and its stage at a glance.'],
+                            ['question' => 'Which CRMs do you work with?', 'answer' => 'We work with popular CRMs and can recommend the best fit for your size, workflow and budget.'],
+                            ['question' => 'Can you connect the CRM to my other tools?', 'answer' => 'Yes — email, calendar, WhatsApp, invoicing and more, so everything stays in sync.'],
+                            ['question' => 'Will my team find it easy to use?', 'answer' => 'We keep it simple and can train your team so the CRM actually gets used day to day.'],
+                            ['question' => 'How much does CRM work cost?', 'answer' => 'It depends on the setup, customisation and integrations needed. We scope it and agree a fixed price first.'],
+                            ['question' => 'How do I get started?', 'answer' => 'Tell us how you handle leads today and where things fall through. We will design a CRM setup that fixes it.'],
+                        ],
+                    ]],
+                ],
+            ],
+
+            // ---------------------------------------------------------------- WHATSAPP & OMNICHANNEL
+            [
+                'title' => 'WhatsApp & Omnichannel Messaging',
+                'slug' => 'whatsapp-omnichannel',
+                'excerpt' => 'Reach customers on WhatsApp and every channel from one inbox — automated replies, broadcasts and support that convert.',
+                'seo' => [
+                    'title' => 'WhatsApp & Omnichannel Messaging Solutions',
+                    'description' => 'Connect WhatsApp, chat, email and social messaging in one inbox with automation, broadcasts and chatbots — so you reply faster and convert more enquiries.',
+                    'focus_keyword' => 'WhatsApp business and omnichannel messaging',
+                ],
+                'sections' => [
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Omnichannel Messaging',
+                        'heading' => 'Meet customers where they already chat',
+                        'width' => 'normal',
+                        'body' => '<p>Your customers message on WhatsApp, social media, website chat and email — and expect fast replies on all of them. We bring every channel into one shared inbox, add automated replies and chatbots for the common questions, and let your whole team respond without juggling apps.</p>'
+                            .'<p>From the official WhatsApp Business API to broadcasts, campaigns and CRM integration, we set up messaging that actually converts enquiries into customers. <a href="/contact">Tell us which channels your customers use</a> and we will propose a setup.</p>',
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'What You Get',
+                        'heading' => 'Faster replies, more conversions',
+                        'items' => [
+                            ['icon' => 'phone', 'title' => 'WhatsApp Business API', 'text' => 'Official WhatsApp setup for automated replies, broadcasts and shared team access.'],
+                            ['icon' => 'layout', 'title' => 'One Shared Inbox', 'text' => 'WhatsApp, chat, email and social messages managed together in one place.'],
+                            ['icon' => 'bolt', 'title' => 'Automated Replies & Chatbots', 'text' => 'Instant answers to common questions, with handover to a human when needed.'],
+                            ['icon' => 'trending', 'title' => 'Broadcasts & Campaigns', 'text' => 'Reach opted-in customers with approved broadcast messages and offers.'],
+                            ['icon' => 'share', 'title' => 'Truly Omnichannel', 'text' => 'Chat, email and social messaging unified so no enquiry is ever missed.'],
+                            ['icon' => 'target', 'title' => 'CRM & Order Integration', 'text' => 'Link conversations to your CRM and orders for full customer context.'],
+                        ],
+                    ]],
+                    ['type' => 'faq', 'data' => [
+                        'eyebrow' => 'Messaging FAQ',
+                        'heading' => 'Common questions about WhatsApp & omnichannel',
+                        'items' => [
+                            ['question' => 'What is omnichannel messaging?', 'answer' => 'Managing WhatsApp, website chat, email and social messages from one shared inbox, so nothing gets missed and replies stay fast.'],
+                            ['question' => 'Can I use the official WhatsApp Business API?', 'answer' => 'Yes. We help you set up the WhatsApp Business API for automated replies, broadcasts and shared team access.'],
+                            ['question' => 'Can I send broadcasts or campaigns?', 'answer' => 'Yes — you can send approved broadcast messages and campaigns to customers who have opted in to hear from you.'],
+                            ['question' => 'Can replies be automated?', 'answer' => 'Yes. We set up automated replies and chatbots for common questions, with handover to a human when needed.'],
+                            ['question' => 'Will all channels be in one place?', 'answer' => 'Yes. WhatsApp, chat, email and social messaging can land in one shared inbox for your whole team.'],
+                            ['question' => 'Can it connect to my CRM or store?', 'answer' => 'Yes. We can link messaging to your CRM and orders so you have full context on every conversation.'],
+                            ['question' => 'Is it compliant?', 'answer' => 'We follow the messaging platform rules, including opt-in requirements for WhatsApp, so your account stays in good standing.'],
+                            ['question' => 'Can multiple team members reply?', 'answer' => 'Yes. Your team can share one number and inbox, with conversations assigned so nothing is missed.'],
+                            ['question' => 'How much does it cost?', 'answer' => 'It depends on the channels, message volume and automation you need. We agree a clear price after scoping your setup.'],
+                            ['question' => 'How do I get started?', 'answer' => 'Tell us which channels your customers use and what you want to automate, and we will propose a setup and price.'],
+                        ],
+                    ]],
+                ],
+            ],
+
+            // ---------------------------------------------------------------- CUSTOM WEB APPLICATIONS
+            [
+                'title' => 'Custom Web Applications & SaaS',
+                'slug' => 'custom-web-applications',
+                'excerpt' => 'Bespoke web apps, customer portals and SaaS products built around your exact workflow — secure, scalable and fully yours.',
+                'seo' => [
+                    'title' => 'Custom Web Application & SaaS Development',
+                    'description' => 'Bespoke web applications, customer portals, dashboards and SaaS products built around your workflow — secure, fast, scalable and fully owned by you.',
+                    'focus_keyword' => 'custom web application development',
+                ],
+                'sections' => [
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Custom Web Apps & SaaS',
+                        'heading' => 'Software built around how you actually work',
+                        'width' => 'normal',
+                        'body' => '<p>When spreadsheets and off-the-shelf tools stop keeping up, a custom web application takes over — built around your exact workflow instead of forcing you to work around someone else\'s. Portals, dashboards, internal tools or a full SaaS product: we design and build it to fit.</p>'
+                            .'<p>Everything is built on secure, modern foundations that scale as you grow, and you own the code outright. <a href="/contact">Share the problem you want to solve</a> and we will map the features, propose a plan and give you a fixed quote for the first phase.</p>',
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'What We Build',
+                        'heading' => 'Web software tailored to your business',
+                        'items' => [
+                            ['icon' => 'code', 'title' => 'Bespoke Web Apps', 'text' => 'Software built for your exact workflow, not a template you have to fight.'],
+                            ['icon' => 'users', 'title' => 'Customer & Client Portals', 'text' => 'Secure logins where customers or clients can see information and take action.'],
+                            ['icon' => 'gauge', 'title' => 'Dashboards & Admin Panels', 'text' => 'Clear internal tools to manage your data, orders and day-to-day operations.'],
+                            ['icon' => 'trending', 'title' => 'SaaS Products', 'text' => 'Subscription products with accounts, billing and dashboards, built to scale.'],
+                            ['icon' => 'shield', 'title' => 'Secure & Scalable', 'text' => 'Modern foundations with security and growth built in from day one.'],
+                            ['icon' => 'star', 'title' => 'You Own the Code', 'text' => 'The application and its code are yours to keep and host anywhere.'],
+                        ],
+                    ]],
+                    ['type' => 'faq', 'data' => [
+                        'eyebrow' => 'Web Apps FAQ',
+                        'heading' => 'Common questions about custom web apps',
+                        'items' => [
+                            ['question' => 'What is a custom web application?', 'answer' => 'Software built specifically for your workflow — like a portal, dashboard or tool — rather than an off-the-shelf product you have to work around.'],
+                            ['question' => 'Can you build a customer or client portal?', 'answer' => 'Yes. We build secure portals where your customers or clients can log in, see information and take action.'],
+                            ['question' => 'Can you build a SaaS product?', 'answer' => 'Yes. We can design and build a subscription-based web product, including accounts, billing and dashboards.'],
+                            ['question' => 'Will it be secure?', 'answer' => 'Yes. We follow security best practices for authentication, data protection and safe handling of sensitive information.'],
+                            ['question' => 'Can it scale as we grow?', 'answer' => 'Yes. We build on solid, modern foundations so your app can handle more users and features over time.'],
+                            ['question' => 'Will I own the code?', 'answer' => 'Completely. You own the application and its code, and can host it wherever you like.'],
+                            ['question' => 'Can you integrate it with other tools?', 'answer' => 'Yes — payments, CRMs, email and other APIs can all be connected.'],
+                            ['question' => 'How much does a custom app cost?', 'answer' => 'Custom apps are quoted individually based on scope. We agree a clear plan and price before building.'],
+                            ['question' => 'How long does it take?', 'answer' => 'It depends on complexity. We break it into phases so you see working software early and often.'],
+                            ['question' => 'How do I get started?', 'answer' => 'Share the problem you want to solve. We will map the features, propose a plan and give you a fixed quote for the first phase.'],
+                        ],
+                    ]],
+                ],
+            ],
+
+            // ---------------------------------------------------------------- API & SYSTEMS INTEGRATION
+            [
+                'title' => 'API & Systems Integration',
+                'slug' => 'api-integration',
+                'excerpt' => 'Connect your website, apps and tools so data flows automatically — no more copy-paste between systems.',
+                'seo' => [
+                    'title' => 'API & Systems Integration Services',
+                    'description' => 'Connect your website, CRM, payment, shipping and other tools with reliable API integrations so data syncs automatically and your systems work as one.',
+                    'focus_keyword' => 'API integration services',
+                ],
+                'sections' => [
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'API & Integration',
+                        'heading' => 'Make your tools talk to each other',
+                        'width' => 'normal',
+                        'body' => '<p>When your website, CRM, payment, shipping and accounting tools do not talk to each other, your team becomes the glue — copying data by hand, making mistakes and wasting hours. API integration connects your systems so information flows between them automatically and everything stays in sync.</p>'
+                            .'<p>We connect the tools you already use, migrate data safely when you switch, and build in monitoring so integrations keep running as your software updates. <a href="/contact">Tell us which tools you want connected</a> and we will propose the integration and a price.</p>',
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'What We Connect',
+                        'heading' => 'Your systems, working as one',
+                        'items' => [
+                            ['icon' => 'share', 'title' => 'API Integrations', 'text' => 'Connect your website, apps and tools so they work together as one system.'],
+                            ['icon' => 'trending', 'title' => 'Payment & Shipping', 'text' => 'Wire up payment gateways, shipping and tax so orders flow end to end.'],
+                            ['icon' => 'target', 'title' => 'CRM & Marketing Sync', 'text' => 'Keep contacts and activity in sync across your CRM and marketing tools.'],
+                            ['icon' => 'layout', 'title' => 'Data Migration & Sync', 'text' => 'Safely move and map data when you switch or combine systems.'],
+                            ['icon' => 'bolt', 'title' => 'Webhooks & Automation', 'text' => 'Trigger actions automatically the moment something happens in a tool.'],
+                            ['icon' => 'shield', 'title' => 'Reliable & Monitored', 'text' => 'Error handling, retries and alerts so integrations keep running smoothly.'],
+                        ],
+                    ]],
+                    ['type' => 'faq', 'data' => [
+                        'eyebrow' => 'Integration FAQ',
+                        'heading' => 'Common questions about API integration',
+                        'items' => [
+                            ['question' => 'What is an API integration?', 'answer' => 'Connecting two or more systems so they share data automatically — for example, sending website orders straight to your shipping and accounting tools.'],
+                            ['question' => 'What can you integrate?', 'answer' => 'Payments, shipping, CRMs, email marketing, accounting, inventory and most tools that offer an API.'],
+                            ['question' => 'Will data sync automatically?', 'answer' => 'Yes. Once connected, data flows between your systems automatically, so you stop copying and pasting.'],
+                            ['question' => 'Can you connect older or custom systems?', 'answer' => 'Often yes. If a system has an API or an export, we can usually integrate it; we confirm after a quick review.'],
+                            ['question' => 'What if an integration fails?', 'answer' => 'We build in error handling, retries and alerts so issues are caught and you are notified, not left with silent data loss.'],
+                            ['question' => 'Can you migrate data between systems?', 'answer' => 'Yes. We can safely move and map data when you switch or combine tools.'],
+                            ['question' => 'Is my data safe during integration?', 'answer' => 'Yes. We use secure connections and transfer only the data required for the integration.'],
+                            ['question' => 'How much do integrations cost?', 'answer' => 'It depends on the systems and complexity involved. We scope each integration and agree a fixed price first.'],
+                            ['question' => 'Do you maintain integrations after launch?', 'answer' => 'Yes. We can monitor and maintain your integrations so they keep working as your tools update.'],
+                            ['question' => 'How do I get started?', 'answer' => 'Tell us which tools you want connected and what should happen between them. We will propose the integration and a price.'],
                         ],
                     ]],
                 ],

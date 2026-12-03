@@ -42,7 +42,6 @@ class MenuSeeder extends Seeder
             ['How It Works', '/how-it-works'],
             ['FAQ', '/faq'],
             ['Blog', '/blog'],
-            ['Careers', '/careers'],
             ['Contact', '/contact'],
             ['Privacy Policy', '/privacy'],
             ['Terms of Service', '/terms'],

@@ -1,7 +1,6 @@
 <?php
 
 use App\Http\Controllers\Site\BlogController;
-use App\Http\Controllers\Site\CareerController;
 use App\Http\Controllers\Site\ContactController;
 use App\Http\Controllers\Site\HomeController;
 use App\Http\Controllers\Site\InquiryController;
@@ -39,9 +38,9 @@ Route::post('/inquiry', [InquiryController::class, 'store'])
     ->name('inquiry.store');
 Route::get('/thank-you/{reference}', [InquiryController::class, 'thanks'])->name('inquiry.thanks');
 
-// Careers
-Route::get('/careers', [CareerController::class, 'index'])->name('careers.index');
-Route::get('/careers/{slug}', [CareerController::class, 'show'])->name('careers.show');
+// Careers retired — 301 any old/indexed careers URLs to the homepage.
+Route::permanentRedirect('/careers', '/');
+Route::permanentRedirect('/careers/{slug}', '/');
 
 /*
 |--------------------------------------------------------------------------

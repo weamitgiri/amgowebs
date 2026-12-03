@@ -13,6 +13,12 @@
         'website-redesign' => ['service-redesign.svg', 'Website redesign illustration showing an outdated site modernised into a fast one', 480, 360],
         'website-maintenance' => ['service-maintenance.svg', 'Website maintenance illustration with a security shield, gear and uptime check', 480, 360],
         'seo-services' => ['service-seo.svg', 'SEO illustration with a magnifier over a rising search-ranking graph', 480, 360],
+        'business-automation' => ['business-automation.svg', 'Business automation illustration with tasks flowing through gears into a completed result', 480, 360],
+        'ai-agents-chatbots' => ['ai-agents.svg', 'AI agents and chatbots illustration of an assistant answering a customer instantly in chat', 480, 360],
+        'crm-development' => ['crm.svg', 'CRM illustration of a sales pipeline with contact cards moving from lead to won deal', 480, 360],
+        'whatsapp-omnichannel' => ['whatsapp-omnichannel.svg', 'Omnichannel messaging illustration with WhatsApp, email and chat flowing into one shared inbox', 480, 360],
+        'custom-web-applications' => ['custom-web-apps.svg', 'Custom web application illustration of a dashboard with components, charts and panels', 480, 360],
+        'api-integration' => ['api-integration.svg', 'API integration illustration of separate tools connected through a central hub with data flowing between them', 480, 360],
     ][$page->slug] ?? null;
 @endphp
 @section('content')
