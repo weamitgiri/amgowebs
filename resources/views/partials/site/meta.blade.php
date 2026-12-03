@@ -6,7 +6,8 @@
     $robots = $seo['robots'] ?? ($settings['seo_robots_default'] ?? 'index, follow');
     $ogTitle = $seo['og_title'] ?? $t;
     $ogDesc = $seo['og_description'] ?? $d;
-    $ogImage = $seo['og_image'] ?? ($settings['seo_default_og_image'] ?? '');
+    $ogImage = ($seo['og_image'] ?? '') ?: (($settings['seo_default_og_image'] ?? '') ?: asset('img/og-default.png'));
+    $ogImageIsDefault = $ogImage === asset('img/og-default.png');
     $ogType = $seo['og_type'] ?? 'website';
 
     // Social profile URLs for Organization sameAs (skip empty / placeholder "#").
@@ -53,7 +54,15 @@
 <meta property="og:description" content="{{ $ogDesc }}">
 <meta property="og:url" content="{{ $canonical }}">
 <meta property="og:locale" content="{{ str_replace('-', '_', app()->getLocale()) }}">
-@if ($ogImage)<meta property="og:image" content="{{ $ogImage }}"><meta property="og:image:alt" content="{{ $ogTitle }}">@endif
+@if ($ogImage)
+<meta property="og:image" content="{{ $ogImage }}">
+<meta property="og:image:alt" content="{{ $ogTitle }}">
+@if ($ogImageIsDefault)
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+@endif
+@endif
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ $ogTitle }}">
 <meta name="twitter:description" content="{{ $ogDesc }}">

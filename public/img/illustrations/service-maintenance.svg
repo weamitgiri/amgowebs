@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Website maintenance illustration: a security shield with a gear and uptime checks">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#22c55e" stop-opacity="0.22"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.spin{animation:sp 10s linear infinite;transform-origin:center}@keyframes sp{to{transform:rotate(360deg)}}.pulse{animation:pl 2.2s ease-in-out infinite;transform-origin:center}@keyframes pl{0%,100%{opacity:.5}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.spin,.pulse{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="180" r="180" fill="url(#glow)"/>
+  <!-- shield -->
+  <g filter="url(#soft)">
+    <path d="M160 70 c40 0 70 -16 70 -16 s30 16 70 16 v70 c0 66 -44 96 -70 108 c-26 -12 -70 -42 -70 -108 z" fill="#0e1126" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
+    <path d="M160 70 c40 0 70 -16 70 -16 s30 16 70 16 v70 c0 66 -44 96 -70 108 c-26 -12 -70 -42 -70 -108 z" fill="url(#g)" opacity="0.1"/>
+    <path d="M200 148 l20 20 l40 -46" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- gear -->
+  <g class="spin" transform="translate(344 118)">
+    <path d="M0 -30 l7 0 3 12 10 4 11 -7 6 6 -7 11 4 10 12 3 0 7 -12 3 -4 10 7 11 -6 6 -11 -7 -10 4 -3 12 -7 0 -3 -12 -10 -4 -11 7 -6 -6 7 -11 -4 -10 -12 -3 0 -7 12 -3 4 -10 -7 -11 6 -6 11 7 10 -4 3 -12 z" transform="scale(0.72)" fill="#141834" stroke="rgba(255,255,255,.14)" stroke-width="2.4"/>
+    <circle r="9" fill="#0b0e22" stroke="#00e5ff" stroke-width="2.6"/>
+  </g>
+  <!-- uptime card -->
+  <g filter="url(#soft)">
+    <rect x="60" y="214" width="150" height="84" rx="14" fill="#141834" stroke="rgba(255,255,255,.12)"/>
+    <circle class="pulse" cx="82" cy="238" r="6" fill="#22c55e"/>
+    <rect x="98" y="233" width="70" height="9" rx="4.5" fill="rgba(255,255,255,.3)"/>
+    <text x="78" y="282" font-family="Manrope,Arial,sans-serif" font-size="22" font-weight="700" fill="url(#g)">99.9%</text>
+    <rect x="150" y="266" width="44" height="8" rx="4" fill="rgba(255,255,255,.16)"/>
+    <rect x="150" y="280" width="30" height="7" rx="3.5" fill="rgba(255,255,255,.12)"/>
+  </g>
+  <!-- backup card -->
+  <g filter="url(#soft)">
+    <rect x="300" y="226" width="120" height="72" rx="14" fill="#141834" stroke="rgba(255,255,255,.12)"/>
+    <g stroke="#00e5ff" stroke-width="2.6" fill="none" stroke-linecap="round">
+      <ellipse cx="332" cy="250" rx="16" ry="6"/>
+      <path d="M316 250 v16 c0 3.3 7.2 6 16 6 s16 -2.7 16 -6 v-16"/>
+    </g>
+    <path d="M364 262 a4 4 0 1 0 1 -5" fill="none" stroke="#22c55e" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M364 254 l1 3 l3 -1" fill="none" stroke="#22c55e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="316" y="280" width="90" height="7" rx="3.5" fill="rgba(255,255,255,.14)"/>
+  </g>
+</svg>

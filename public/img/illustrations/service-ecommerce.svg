@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="E-commerce illustration: an online store with product cards, a shopping cart and secure checkout">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <linearGradient id="gBtn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6c5cff"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ff3d9a" stop-opacity="0.28"/><stop offset="1" stop-color="#ff3d9a" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.float{animation:f 5.5s ease-in-out infinite}@keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}@media (prefers-reduced-motion:reduce){.float{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="170" r="180" fill="url(#glow)"/>
+  <!-- storefront -->
+  <g filter="url(#soft)">
+    <rect x="86" y="64" width="308" height="232" rx="18" fill="#0e1126" stroke="rgba(255,255,255,.1)"/>
+    <rect x="86" y="64" width="308" height="40" rx="18" fill="#141834"/><rect x="86" y="88" width="308" height="16" fill="#141834"/>
+    <rect x="110" y="78" width="96" height="12" rx="6" fill="url(#g)"/>
+    <path d="M356 78 h18 v6 a9 9 0 0 1 -18 0 z" fill="#00e5ff"/>
+    <!-- product cards -->
+    <g>
+      <rect x="110" y="122" width="80" height="104" rx="10" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+      <rect x="122" y="134" width="56" height="48" rx="8" fill="rgba(108,92,255,.25)"/>
+      <rect x="122" y="190" width="44" height="8" rx="4" fill="rgba(255,255,255,.22)"/>
+      <rect x="122" y="204" width="28" height="10" rx="5" fill="url(#g)"/>
+    </g>
+    <g>
+      <rect x="200" y="122" width="80" height="104" rx="10" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+      <rect x="212" y="134" width="56" height="48" rx="8" fill="rgba(0,229,255,.22)"/>
+      <rect x="212" y="190" width="44" height="8" rx="4" fill="rgba(255,255,255,.22)"/>
+      <rect x="212" y="204" width="28" height="10" rx="5" fill="url(#g)"/>
+    </g>
+    <g>
+      <rect x="290" y="122" width="80" height="104" rx="10" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+      <rect x="302" y="134" width="56" height="48" rx="8" fill="rgba(255,61,154,.22)"/>
+      <rect x="302" y="190" width="44" height="8" rx="4" fill="rgba(255,255,255,.22)"/>
+      <rect x="302" y="204" width="28" height="10" rx="5" fill="url(#g)"/>
+    </g>
+    <!-- checkout bar -->
+    <rect x="110" y="244" width="166" height="34" rx="9" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+    <path d="M124 252 a4 4 0 0 1 4 0 l3 16 h18 l3 -12 h-26" fill="none" stroke="#00e5ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="300" y="244" width="70" height="34" rx="9" fill="url(#gBtn)"/>
+    <rect x="316" y="257" width="38" height="8" rx="4" fill="rgba(255,255,255,.9)"/>
+  </g>
+  <!-- floating cart badge -->
+  <g class="float" filter="url(#soft)">
+    <circle cx="396" cy="118" r="30" fill="#141834" stroke="rgba(255,255,255,.14)"/>
+    <path d="M384 108 h4 l3 18 h14 l3 -13 h-18" fill="none" stroke="#ff3d9a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="393" cy="130" r="2.6" fill="#ff3d9a"/><circle cx="403" cy="130" r="2.6" fill="#ff3d9a"/>
+    <circle cx="410" cy="100" r="10" fill="url(#g)"/>
+  </g>
+  <!-- secure tag -->
+  <g class="float" style="animation-delay:1s" filter="url(#soft)">
+    <rect x="44" y="224" width="78" height="54" rx="13" fill="#141834" stroke="rgba(255,255,255,.14)"/>
+    <path d="M83 236 c7 0 12 3 12 3 v8 c0 9 -6 13 -12 16 c-6 -3 -12 -7 -12 -16 v-8 s5 -3 12 -3 z" fill="rgba(34,197,94,.18)" stroke="#22c55e" stroke-width="2"/>
+    <path d="M77 251 l4 4 l7 -8" fill="none" stroke="#22c55e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

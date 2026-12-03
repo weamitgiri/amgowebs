@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Website design studio">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
       <stop offset="0" stop-color="#6c5cff"/>
       <stop offset="0.5" stop-color="#00e5ff"/>
       <stop offset="1" stop-color="#ff3d9a"/>
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="#05060f"/>
-  <circle cx="32" cy="32" r="16" fill="url(#g)"/>
-  <circle cx="32" cy="32" r="24" fill="none" stroke="url(#g)" stroke-width="2" opacity="0.5"/>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" opacity="0.4"/>
+  <path d="M16 44 L27 31 L37 38 L48 20" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="20" r="6" fill="#00e5ff"/>
 </svg>

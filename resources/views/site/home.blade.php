@@ -53,14 +53,8 @@
                 <div>A team of <b style="color:#fff;font-family:var(--font-head)">{{ $teamSize }} developers</b> · building fast, modern websites for businesses worldwide</div>
             </div>
         </div>
-        <div class="hero-visual" data-reveal data-delay="2" aria-hidden="true">
-            <div class="orbit o1"><span class="sat"></span></div>
-            <div class="orbit o2"><span class="sat"></span></div>
-            <div class="orbit o3"><span class="sat"></span></div>
-            <div class="core"></div>
-            <span class="hero-chip chip-1"><span data-icon="gauge" data-size="15"></span> Fast &amp; secure</span>
-            <span class="hero-chip chip-2"><span data-icon="search" data-size="15"></span> SEO-ready</span>
-            <span class="hero-chip chip-3"><span data-icon="mobile" data-size="15"></span> Responsive</span>
+        <div class="hero-visual" data-reveal data-delay="2">
+            <img src="{{ asset('img/illustrations/hero-home.svg') }}" class="hero-art" width="760" height="600" fetchpriority="high" decoding="async" alt="A professional business website dashboard showing analytics, SEO and page-speed results">
         </div>
     </div>
     <div class="hero-scroll" aria-hidden="true">SCROLL</div>

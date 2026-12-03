@@ -1,13 +1,35 @@
 @extends('layouts.site')
 
+@php
+    // Per-page hero illustration (file, alt, width, height). Pages not listed keep a text-only hero.
+    $heroArt = [
+        'about' => ['about-team.svg', 'Illustration of our connected team of 50+ developers, designers and specialists', 480, 380],
+        'services' => ['service-development.svg', 'Illustration of website development with code, a terminal and tools', 480, 360],
+        'industries' => ['global-reach.svg', 'Illustration of worldwide reach across the UK, Europe, US, Australia and New Zealand', 480, 380],
+        'how-it-works' => ['process-steps.svg', 'Illustration of our four-step website process from enquiry to launch', 480, 380],
+        'portfolio' => ['service-web-design.svg', 'Illustration of the kinds of websites we design and build', 480, 360],
+        'website-design' => ['service-web-design.svg', 'Website design illustration with an artboard, layout blocks and colour swatches', 480, 360],
+        'ecommerce-website-development' => ['service-ecommerce.svg', 'E-commerce illustration with product cards, a shopping cart and secure checkout', 480, 360],
+        'website-redesign' => ['service-redesign.svg', 'Website redesign illustration showing an outdated site modernised into a fast one', 480, 360],
+        'website-maintenance' => ['service-maintenance.svg', 'Website maintenance illustration with a security shield, gear and uptime check', 480, 360],
+        'seo-services' => ['service-seo.svg', 'SEO illustration with a magnifier over a rising search-ranking graph', 480, 360],
+    ][$page->slug] ?? null;
+@endphp
 @section('content')
-<section class="page-hero">
+<section class="page-hero{{ $heroArt ? ' page-hero--media' : '' }}">
     <div class="hero-grid"></div>
     <div class="container">
-        <span class="eyebrow" data-reveal>{{ $page->title }}</span>
-        <h1 data-reveal data-delay="1">{{ $page->title }}</h1>
-        @if ($page->excerpt)<p data-reveal data-delay="2">{{ $page->excerpt }}</p>@endif
-        <div class="breadcrumb" data-reveal data-delay="3"><a href="{{ url('/') }}">Home</a><span class="sep">/</span><span>{{ $page->title }}</span></div>
+        <div class="page-hero-copy">
+            <span class="eyebrow" data-reveal>{{ $page->title }}</span>
+            <h1 data-reveal data-delay="1">{{ $page->title }}</h1>
+            @if ($page->excerpt)<p data-reveal data-delay="2">{{ $page->excerpt }}</p>@endif
+            <div class="breadcrumb" data-reveal data-delay="3"><a href="{{ url('/') }}">Home</a><span class="sep">/</span><span>{{ $page->title }}</span></div>
+        </div>
+        @if ($heroArt)
+            <div class="page-hero-art" data-reveal data-delay="2">
+                <img src="{{ asset('img/illustrations/'.$heroArt[0]) }}" width="{{ $heroArt[2] }}" height="{{ $heroArt[3] }}" loading="lazy" decoding="async" alt="{{ $heroArt[1] }}">
+            </div>
+        @endif
     </div>
 </section>
 @include('partials.site.breadcrumb-schema', ['crumbs' => [

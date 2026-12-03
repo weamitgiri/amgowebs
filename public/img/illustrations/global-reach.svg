@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" width="480" height="380" role="img" aria-label="Illustration of a globe showing worldwide reach across the UK, Europe, US, Australia and New Zealand">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient>
+    <radialGradient id="globe" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#141b3f"/><stop offset="1" stop-color="#0a0c1d"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#00e5ff" stop-opacity="0.28"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.pin{animation:pin 2.4s ease-in-out infinite;transform-origin:center}@keyframes pin{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.3)}}.orbit{animation:orb 16s linear infinite;transform-origin:240px 190px}@keyframes orb{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.pin,.orbit{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="190" r="185" fill="url(#glow)"/>
+  <!-- orbit ring -->
+  <g class="orbit"><ellipse cx="240" cy="190" rx="168" ry="60" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1.5"/><circle cx="408" cy="190" r="5" fill="#ff3d9a"/></g>
+  <!-- globe -->
+  <g filter="url(#soft)">
+    <circle cx="240" cy="190" r="118" fill="url(#globe)" stroke="rgba(255,255,255,.1)"/>
+    <!-- longitudes/latitudes -->
+    <g fill="none" stroke="url(#g)" stroke-width="1.4" opacity="0.5">
+      <ellipse cx="240" cy="190" rx="118" ry="44"/><ellipse cx="240" cy="190" rx="118" ry="82"/>
+      <ellipse cx="240" cy="190" rx="44" ry="118"/><ellipse cx="240" cy="190" rx="82" ry="118"/>
+      <line x1="122" y1="190" x2="358" y2="190"/><line x1="240" y1="72" x2="240" y2="308"/>
+    </g>
+    <!-- abstract land blobs -->
+    <g fill="url(#g)" opacity="0.22">
+      <path d="M198 150 q18 -14 40 -6 q14 6 8 22 q-10 16 -30 12 q-24 -4 -18 -28 z"/>
+      <path d="M268 198 q22 -6 30 10 q6 18 -16 24 q-22 2 -24 -16 q0 -14 10 -18 z"/>
+      <path d="M176 214 q16 -4 20 10 q2 14 -14 16 q-16 0 -16 -14 q0 -10 10 -12 z"/>
+    </g>
+  </g>
+  <!-- location pins -->
+  <g>
+    <g class="pin" style="animation-delay:0s"><circle cx="208" cy="150" r="6" fill="#00e5ff"/><circle cx="208" cy="150" r="12" fill="none" stroke="#00e5ff" stroke-width="2" opacity="0.5"/></g>
+    <g class="pin" style="animation-delay:.6s"><circle cx="284" cy="162" r="6" fill="#6c5cff"/><circle cx="284" cy="162" r="12" fill="none" stroke="#6c5cff" stroke-width="2" opacity="0.5"/></g>
+    <g class="pin" style="animation-delay:1.2s"><circle cx="300" cy="226" r="6" fill="#ff3d9a"/><circle cx="300" cy="226" r="12" fill="none" stroke="#ff3d9a" stroke-width="2" opacity="0.5"/></g>
+    <g class="pin" style="animation-delay:1.8s"><circle cx="196" cy="224" r="6" fill="#22c55e"/><circle cx="196" cy="224" r="12" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.5"/></g>
+  </g>
+  <!-- country chips -->
+  <g font-family="Manrope,Arial,sans-serif" font-size="14" font-weight="600" fill="#e8eaff">
+    <g filter="url(#soft)"><rect x="40" y="96" width="78" height="30" rx="15" fill="#141834" stroke="rgba(255,255,255,.14)"/><text x="79" y="116" text-anchor="middle">UK · EU</text></g>
+    <g filter="url(#soft)"><rect x="372" y="118" width="72" height="30" rx="15" fill="#141834" stroke="rgba(255,255,255,.14)"/><text x="408" y="138" text-anchor="middle">US · CA</text></g>
+    <g filter="url(#soft)"><rect x="360" y="252" width="86" height="30" rx="15" fill="#141834" stroke="rgba(255,255,255,.14)"/><text x="403" y="272" text-anchor="middle">AU · NZ</text></g>
+  </g>
+</svg>

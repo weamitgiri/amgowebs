@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Website development illustration: a code editor window with a terminal and settings gear">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5cff"/><stop offset="0.55" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.3"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.5"/></filter>
+    <style>.blink{animation:bk 1.1s steps(1) infinite}@keyframes bk{0%,50%{opacity:1}51%,100%{opacity:0}}.spin{animation:sp 9s linear infinite;transform-origin:center}@keyframes sp{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.blink,.spin{animation:none}}</style>
+  </defs>
+  <circle cx="240" cy="170" r="180" fill="url(#glow)"/>
+  <g filter="url(#soft)">
+    <rect x="70" y="66" width="340" height="228" rx="18" fill="#0e1126" stroke="rgba(255,255,255,.1)"/>
+    <rect x="70" y="66" width="340" height="40" rx="18" fill="#141834"/><rect x="70" y="90" width="340" height="16" fill="#141834"/>
+    <circle cx="92" cy="86" r="5" fill="#ff3d9a"/><circle cx="110" cy="86" r="5" fill="#ffb020"/><circle cx="128" cy="86" r="5" fill="#22c55e"/>
+    <!-- gutter -->
+    <rect x="70" y="106" width="34" height="188" fill="#0b0e22"/>
+    <!-- code lines -->
+    <g font-family="monospace" font-size="13">
+      <rect x="118" y="124" width="36" height="9" rx="4.5" fill="#6c5cff"/><rect x="160" y="124" width="70" height="9" rx="4.5" fill="rgba(255,255,255,.22)"/><rect x="236" y="124" width="40" height="9" rx="4.5" fill="#00e5ff"/>
+      <rect x="134" y="146" width="54" height="9" rx="4.5" fill="#ff3d9a"/><rect x="194" y="146" width="90" height="9" rx="4.5" fill="rgba(255,255,255,.18)"/>
+      <rect x="134" y="168" width="40" height="9" rx="4.5" fill="#00e5ff"/><rect x="180" y="168" width="120" height="9" rx="4.5" fill="rgba(255,255,255,.14)"/><rect x="306" y="168" width="34" height="9" rx="4.5" fill="#22c55e"/>
+      <rect x="150" y="190" width="70" height="9" rx="4.5" fill="rgba(255,255,255,.2)"/><rect x="226" y="190" width="46" height="9" rx="4.5" fill="#6c5cff"/>
+      <rect x="118" y="212" width="52" height="9" rx="4.5" fill="#ff3d9a"/><rect x="176" y="212" width="86" height="9" rx="4.5" fill="rgba(255,255,255,.18)"/>
+      <rect x="118" y="234" width="30" height="9" rx="4.5" fill="#6c5cff"/>
+    </g>
+    <!-- terminal strip -->
+    <rect x="118" y="256" width="270" height="24" rx="7" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+    <path d="M130 263 l8 5 l-8 5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="150" y="264" width="150" height="8" rx="4" fill="rgba(255,255,255,.22)"/>
+    <rect class="blink" x="308" y="262" width="7" height="12" rx="1.5" fill="#00e5ff"/>
+  </g>
+  <!-- brackets -->
+  <g font-family="monospace" font-weight="700" fill="url(#g)" font-size="54">
+    <text x="36" y="200">&lt;</text><text x="410" y="200">/&gt;</text>
+  </g>
+  <!-- gear -->
+  <g class="spin" transform="translate(372 272)">
+    <g fill="#141834" stroke="rgba(255,255,255,.14)" stroke-width="2">
+      <path d="M0 -26 l6 0 3 10 9 4 9 -6 5 5 -6 9 4 9 10 3 0 6 -10 3 -4 9 6 9 -5 5 -9 -6 -9 4 -3 10 -6 0 -3 -10 -9 -4 -9 6 -5 -5 6 -9 -4 -9 -10 -3 0 -6 10 -3 4 -9 -6 -9 5 -5 9 6 9 -4 3 -10 z" transform="scale(0.8)"/>
+    </g>
+    <circle r="8" fill="#0b0e22" stroke="#00e5ff" stroke-width="2.5"/>
+  </g>
+</svg>

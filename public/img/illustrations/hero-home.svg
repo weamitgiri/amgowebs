@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 600" width="760" height="600" role="img" aria-label="A professional website dashboard with analytics, SEO and speed cards">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5cff"/>
+      <stop offset="0.55" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <linearGradient id="gBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6c5cff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#6c5cff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#6c5cff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <style>
+      .float1 { animation: f1 6s ease-in-out infinite; }
+      .float2 { animation: f2 7s ease-in-out infinite; }
+      .float3 { animation: f3 5.5s ease-in-out infinite; }
+      .pulse  { animation: pl 2.4s ease-in-out infinite; transform-origin:center; }
+      .grow   { animation: gr 2.2s ease-out both; transform-box:fill-box; transform-origin:bottom; }
+      .draw   { stroke-dasharray:520; stroke-dashoffset:520; animation: dr 2.6s ease-out forwards; }
+      .dot    { animation: pl 2.4s ease-in-out infinite; transform-origin:center; }
+      @keyframes f1 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+      @keyframes f2 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(10px)} }
+      @keyframes f3 { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+      @keyframes pl { 0%,100%{opacity:.55;transform:scale(1)} 50%{opacity:1;transform:scale(1.25)} }
+      @keyframes gr { from{transform:scaleY(0)} to{transform:scaleY(1)} }
+      @keyframes dr { to{stroke-dashoffset:0} }
+      @media (prefers-reduced-motion: reduce){
+        .float1,.float2,.float3,.pulse,.dot{animation:none}
+        .grow{animation:none}
+        .draw{stroke-dashoffset:0;animation:none}
+      }
+    </style>
+  </defs>
+
+  <!-- ambient glows -->
+  <circle cx="300" cy="230" r="260" fill="url(#glow)"/>
+  <circle cx="600" cy="430" r="150" fill="#00e5ff" opacity="0.10"/>
+
+  <!-- main browser / dashboard card -->
+  <g filter="url(#soft)">
+    <rect x="96" y="120" width="520" height="360" rx="22" fill="#0e1126" stroke="rgba(255,255,255,.1)"/>
+    <!-- top bar -->
+    <rect x="96" y="120" width="520" height="46" rx="22" fill="#141834"/>
+    <rect x="96" y="150" width="520" height="16" fill="#141834"/>
+    <circle cx="122" cy="143" r="5" fill="#ff3d9a"/>
+    <circle cx="140" cy="143" r="5" fill="#ffb020"/>
+    <circle cx="158" cy="143" r="5" fill="#22c55e"/>
+    <rect x="196" y="133" width="300" height="20" rx="10" fill="#0b0e22" stroke="rgba(255,255,255,.08)"/>
+    <circle cx="214" cy="143" r="4" fill="#00e5ff"/>
+    <rect x="228" y="139" width="150" height="8" rx="4" fill="rgba(255,255,255,.18)"/>
+
+    <!-- heading row -->
+    <rect x="124" y="192" width="150" height="14" rx="7" fill="rgba(255,255,255,.26)"/>
+    <rect x="124" y="214" width="96" height="10" rx="5" fill="rgba(255,255,255,.12)"/>
+    <rect x="516" y="190" width="72" height="26" rx="13" fill="url(#gBtn)"/>
+
+    <!-- stat tiles -->
+    <g>
+      <rect x="124" y="250" width="140" height="70" rx="12" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+      <rect x="140" y="266" width="54" height="9" rx="4.5" fill="rgba(255,255,255,.2)"/>
+      <rect x="140" y="286" width="86" height="16" rx="6" fill="url(#g)"/>
+    </g>
+    <g>
+      <rect x="286" y="250" width="140" height="70" rx="12" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+      <rect x="302" y="266" width="48" height="9" rx="4.5" fill="rgba(255,255,255,.2)"/>
+      <rect x="302" y="286" width="72" height="16" rx="6" fill="#00e5ff" opacity="0.85"/>
+    </g>
+    <g>
+      <rect x="448" y="250" width="140" height="70" rx="12" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+      <rect x="464" y="266" width="40" height="9" rx="4.5" fill="rgba(255,255,255,.2)"/>
+      <rect x="464" y="286" width="60" height="16" rx="6" fill="#ff3d9a" opacity="0.85"/>
+    </g>
+
+    <!-- chart panel -->
+    <rect x="124" y="340" width="464" height="120" rx="12" fill="#0b0e22" stroke="rgba(255,255,255,.07)"/>
+    <!-- bars -->
+    <g>
+      <rect class="grow" x="150" y="400" width="26" height="44" rx="5" fill="url(#bar)" style="animation-delay:.1s"/>
+      <rect class="grow" x="192" y="384" width="26" height="60" rx="5" fill="url(#bar)" style="animation-delay:.25s"/>
+      <rect class="grow" x="234" y="410" width="26" height="34" rx="5" fill="url(#bar)" style="animation-delay:.4s"/>
+      <rect class="grow" x="276" y="372" width="26" height="72" rx="5" fill="url(#bar)" style="animation-delay:.55s"/>
+      <rect class="grow" x="318" y="392" width="26" height="52" rx="5" fill="url(#bar)" style="animation-delay:.7s"/>
+    </g>
+    <!-- trend line -->
+    <path class="draw" d="M150 416 L192 404 L234 410 L276 384 L318 392 L372 360 L430 352 L500 330 L560 312"
+          fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="dot" cx="560" cy="312" r="6" fill="#00e5ff"/>
+  </g>
+
+  <!-- floating card: SEO -->
+  <g class="float1">
+    <rect x="40" y="188" width="150" height="58" rx="14" fill="#141834" stroke="rgba(255,255,255,.12)" filter="url(#soft)"/>
+    <circle cx="70" cy="217" r="16" fill="rgba(0,229,255,.16)"/>
+    <path d="M63 217 l5 5 l9 -11" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="96" y="206" width="70" height="9" rx="4.5" fill="rgba(255,255,255,.85)"/>
+    <rect x="96" y="222" width="52" height="8" rx="4" fill="rgba(255,255,255,.3)"/>
+  </g>
+
+  <!-- floating card: Speed A+ -->
+  <g class="float2">
+    <rect x="540" y="150" width="160" height="60" rx="14" fill="#141834" stroke="rgba(255,255,255,.12)" filter="url(#soft)"/>
+    <circle cx="572" cy="180" r="17" fill="rgba(108,92,255,.18)"/>
+    <path d="M572 171 v9 l6 4" fill="none" stroke="#6c5cff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="572" cy="180" r="12" fill="none" stroke="#6c5cff" stroke-width="2.5" opacity="0.6"/>
+    <rect x="600" y="168" width="78" height="9" rx="4.5" fill="rgba(255,255,255,.85)"/>
+    <rect x="600" y="184" width="48" height="8" rx="4" fill="rgba(255,255,255,.3)"/>
+  </g>
+
+  <!-- floating card: responsive devices -->
+  <g class="float3">
+    <rect x="556" y="396" width="168" height="70" rx="14" fill="#141834" stroke="rgba(255,255,255,.12)" filter="url(#soft)"/>
+    <rect x="578" y="414" width="34" height="34" rx="5" fill="none" stroke="#ff3d9a" stroke-width="2.5"/>
+    <rect x="618" y="420" width="18" height="28" rx="4" fill="none" stroke="#00e5ff" stroke-width="2.5"/>
+    <rect x="648" y="412" width="60" height="9" rx="4.5" fill="rgba(255,255,255,.85)"/>
+    <rect x="648" y="428" width="42" height="8" rx="4" fill="rgba(255,255,255,.3)"/>
+  </g>
+
+  <!-- small sparkles -->
+  <circle class="pulse" cx="470" cy="150" r="4" fill="#ff3d9a" style="animation-delay:.3s"/>
+  <circle class="pulse" cx="96" cy="430" r="4" fill="#00e5ff" style="animation-delay:.9s"/>
+</svg>

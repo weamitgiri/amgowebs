@@ -671,3 +671,26 @@ a.feature.feature--link p { flex: 1; }
 .feature-more .ico { width: 15px; height: 15px; transition: transform .2s ease; }
 a.feature.feature--link:hover .feature-more { color: #fff; }
 a.feature.feature--link:hover .feature-more .ico { transform: translateX(4px); }
+
+/* ---------------------------------------------------------------- Illustrations (custom SVG art) */
+.hero-art { width: 100%; height: auto; max-width: 620px; display: block; margin-inline: auto;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, .55)); }
+
+/* Two-column hero for interior pages that have an illustration */
+.page-hero--media { text-align: left; }
+.page-hero--media .container { position: relative; z-index: 2; display: grid;
+  grid-template-columns: 1.1fr .9fr; align-items: center; gap: 44px; }
+.page-hero--media .page-hero-copy { min-width: 0; }
+.page-hero--media .page-hero-copy p { margin-left: 0; margin-right: 0; }
+.page-hero--media .breadcrumb { justify-content: flex-start; }
+.page-hero-art { display: flex; justify-content: center; }
+.page-hero-art img { width: 100%; height: auto; max-width: 460px;
+  filter: drop-shadow(0 26px 52px rgba(0, 0, 0, .5)); }
+
+@media (max-width: 860px) {
+  .page-hero--media .container { grid-template-columns: 1fr; gap: 26px; }
+  .page-hero--media { text-align: center; }
+  .page-hero--media .breadcrumb { justify-content: center; }
+  .page-hero--media .page-hero-copy p { margin-inline: auto; }
+  .page-hero-art { order: -1; max-width: 340px; margin-inline: auto; }
+}
