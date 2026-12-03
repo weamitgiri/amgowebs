@@ -649,6 +649,23 @@ class PageSeeder extends Seeder
                             ['icon' => 'trending', 'title' => 'Scales With You', 'text' => 'Start with one process and add more as you grow — your automations grow too.'],
                         ],
                     ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'How It Works',
+                        'heading' => 'From busywork to done-for-you in four steps',
+                        'items' => [
+                            ['icon' => 'search', 'title' => '1. Map your process', 'text' => 'We walk through how the task is done today and pinpoint exactly where the time and errors come from.'],
+                            ['icon' => 'target', 'title' => '2. Design the automation', 'text' => 'We plan the triggers, steps and tools involved and agree a clear fixed price before any build begins.'],
+                            ['icon' => 'bolt', 'title' => '3. Build & test', 'text' => 'We build the workflow, connect your apps and test it on real data so it runs reliably from day one.'],
+                            ['icon' => 'rocket', 'title' => '4. Launch & monitor', 'text' => 'We go live with logging and alerts in place, then refine and add more automations as you grow.'],
+                        ],
+                    ]],
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Why Automate',
+                        'heading' => 'Give your team their hours back',
+                        'width' => 'normal',
+                        'body' => '<p>Manual admin is expensive in ways that never show up on an invoice: missed follow-ups, duplicated data, slow quotes and the mental load of remembering every step. Business process automation removes that drag so your people focus on customers, sales and the work only humans can do — while repetitive tasks run quietly in the background, accurately, every single time.</p>'
+                            .'<p>Automation works best when your tools already talk to each other and your data is clean, so we often pair it with <a href="/api-integration">API integration</a>, a well-structured <a href="/crm-development">CRM</a> and <a href="/ai-agents-chatbots">AI agents</a> that handle enquiries end to end. Not sure where to start? <a href="/contact">Tell us where your day disappears</a> and we will recommend the automations with the fastest payback.</p>',
+                    ]],
                     ['type' => 'faq', 'data' => [
                         'eyebrow' => 'Automation FAQ',
                         'heading' => 'Common questions about business automation',
@@ -697,6 +714,23 @@ class PageSeeder extends Seeder
                             ['icon' => 'map', 'title' => 'Multilingual', 'text' => 'Chats with customers in multiple languages, perfect for a global audience.'],
                             ['icon' => 'shield', 'title' => 'Secure & Private', 'text' => 'Built with privacy in mind, connecting only the data the agent needs to do its job.'],
                         ],
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'How It Works',
+                        'heading' => 'Your AI assistant, live in four steps',
+                        'items' => [
+                            ['icon' => 'star', 'title' => '1. Learn your business', 'text' => 'We gather your services, pricing, FAQs and documents so the agent answers from real, accurate information.'],
+                            ['icon' => 'target', 'title' => '2. Design the conversations', 'text' => 'We map the questions to handle, when to capture a lead and the moment to hand over to a human.'],
+                            ['icon' => 'bolt', 'title' => '3. Build & train', 'text' => 'We build the agent, connect your website and channels, and test its answers until they are accurate and on-brand.'],
+                            ['icon' => 'rocket', 'title' => '4. Launch & improve', 'text' => 'We go live, watch real conversations and keep sharpening the answers so it gets better over time.'],
+                        ],
+                    ]],
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Why AI Agents',
+                        'heading' => 'Answer every customer the moment they ask',
+                        'width' => 'normal',
+                        'body' => '<p>Speed wins deals. Studies of online enquiries consistently show that the business which replies first usually wins the customer — yet most enquiries arrive after hours or when your team is busy. A custom AI chatbot closes that gap: it greets every visitor instantly, answers questions in natural language, qualifies the serious buyers and books them in, day or night, without adding headcount.</p>'
+                            .'<p>An AI agent is most powerful when it is connected to the rest of your business, so we often deploy it alongside <a href="/whatsapp-omnichannel">WhatsApp and omnichannel messaging</a>, push qualified leads straight into your <a href="/crm-development">CRM</a>, and trigger <a href="/business-automation">automated follow-ups</a>. <a href="/contact">Tell us what you want it to handle</a> — support, sales or both — and we will propose a plan.</p>',
                     ]],
                     ['type' => 'faq', 'data' => [
                         'eyebrow' => 'AI FAQ',
@@ -747,6 +781,23 @@ class PageSeeder extends Seeder
                             ['icon' => 'gauge', 'title' => 'Reports & Dashboards', 'text' => 'Clear dashboards that show what is working and where deals are won or lost.'],
                         ],
                     ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'How It Works',
+                        'heading' => 'A CRM your team will actually use, in four steps',
+                        'items' => [
+                            ['icon' => 'search', 'title' => '1. Review how you sell', 'text' => 'We look at how leads arrive, how you follow up and where deals currently slip through the cracks.'],
+                            ['icon' => 'layout', 'title' => '2. Choose & shape the CRM', 'text' => 'We set up a new CRM or tune your existing one around your real pipeline, stages and fields.'],
+                            ['icon' => 'share', 'title' => '3. Connect & automate', 'text' => 'We pipe in website enquiries, connect your email, calendar and messaging, and automate the follow-ups.'],
+                            ['icon' => 'rocket', 'title' => '4. Train & refine', 'text' => 'We train your team, set up dashboards, then adjust as you use it so it keeps earning its keep.'],
+                        ],
+                    ]],
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Why a CRM',
+                        'heading' => 'Turn scattered leads into steady sales',
+                        'width' => 'normal',
+                        'body' => '<p>When enquiries live in an inbox, a notebook and three different apps, good leads go cold simply because nobody followed up in time. A properly set-up CRM gives you one reliable place for every contact, deal and conversation, with reminders and automations that make sure each opportunity is chased while it is still warm — so your sales become predictable instead of accidental.</p>'
+                            .'<p>A CRM delivers the most when the rest of your stack feeds into it, so we commonly connect it with <a href="/whatsapp-omnichannel">WhatsApp and omnichannel messaging</a>, layer on <a href="/business-automation">follow-up automation</a>, and wire up your other tools through <a href="/api-integration">API integration</a>. <a href="/contact">Tell us how you handle leads today</a> and we will design a setup that closes the gaps.</p>',
+                    ]],
                     ['type' => 'faq', 'data' => [
                         'eyebrow' => 'CRM FAQ',
                         'heading' => 'Common questions about CRM',
@@ -795,6 +846,23 @@ class PageSeeder extends Seeder
                             ['icon' => 'share', 'title' => 'Truly Omnichannel', 'text' => 'Chat, email and social messaging unified so no enquiry is ever missed.'],
                             ['icon' => 'target', 'title' => 'CRM & Order Integration', 'text' => 'Link conversations to your CRM and orders for full customer context.'],
                         ],
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'How It Works',
+                        'heading' => 'One inbox for every channel, in four steps',
+                        'items' => [
+                            ['icon' => 'search', 'title' => '1. Map your channels', 'text' => 'We find where your customers actually message you — WhatsApp, chat, email and social — and what they ask.'],
+                            ['icon' => 'phone', 'title' => '2. Set up WhatsApp & inbox', 'text' => 'We set up the official WhatsApp Business API and bring every channel into one shared team inbox.'],
+                            ['icon' => 'bolt', 'title' => '3. Add automations', 'text' => 'We add automated replies, chatbots and broadcasts for the common questions and campaigns.'],
+                            ['icon' => 'rocket', 'title' => '4. Launch & optimise', 'text' => 'We go live, connect your CRM and orders, then refine replies to convert more conversations.'],
+                        ],
+                    ]],
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Why Omnichannel',
+                        'heading' => 'Reply faster, win more customers',
+                        'width' => 'normal',
+                        'body' => '<p>WhatsApp is how billions of people now prefer to talk to businesses — and customers who message expect a reply in minutes, not the next working day. Scattering those conversations across personal phones, separate apps and inboxes means missed messages and lost sales. Bringing WhatsApp, website chat, email and social into one shared inbox lets your whole team reply quickly, consistently and without anything falling through the cracks.</p>'
+                            .'<p>Messaging converts best when it is more than a chat window, so we connect it to <a href="/ai-agents-chatbots">AI chatbots</a> that answer instantly, log every conversation in your <a href="/crm-development">CRM</a>, and trigger <a href="/business-automation">automated follow-ups</a> after the chat. <a href="/contact">Tell us which channels your customers use</a> and we will propose a setup.</p>',
                     ]],
                     ['type' => 'faq', 'data' => [
                         'eyebrow' => 'Messaging FAQ',
@@ -845,6 +913,23 @@ class PageSeeder extends Seeder
                             ['icon' => 'star', 'title' => 'You Own the Code', 'text' => 'The application and its code are yours to keep and host anywhere.'],
                         ],
                     ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'How It Works',
+                        'heading' => 'From idea to working software, in four steps',
+                        'items' => [
+                            ['icon' => 'search', 'title' => '1. Discovery & scope', 'text' => 'We dig into the problem, your workflow and your users, then define exactly what the first version must do.'],
+                            ['icon' => 'layout', 'title' => '2. Design & plan', 'text' => 'We design the screens and data, map the features into phases and give you a fixed quote for phase one.'],
+                            ['icon' => 'code', 'title' => '3. Build in phases', 'text' => 'We build on secure, modern foundations and ship in stages so you see and use working software early.'],
+                            ['icon' => 'rocket', 'title' => '4. Launch & support', 'text' => 'We launch, hand over code you fully own, and support and extend the app as your needs grow.'],
+                        ],
+                    ]],
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Why Build Custom',
+                        'heading' => 'Software that fits you — not the other way around',
+                        'width' => 'normal',
+                        'body' => '<p>Off-the-shelf tools are brilliant until your business outgrows them. Then you start paying per-seat fees for features you never use, bending your process to fit someone else\'s software, and stitching gaps together with spreadsheets. A custom web application flips that around: it is built for exactly how you work, removes the manual workarounds, and becomes an asset you own outright instead of a subscription you rent forever.</p>'
+                            .'<p>Custom software is at its best when it is connected, so we build in <a href="/api-integration">API integration</a> with the tools you already rely on, add <a href="/business-automation">automation</a> for the repetitive steps, and can link it to your <a href="/crm-development">CRM</a>. <a href="/contact">Share the problem you want to solve</a> and we will map the features, propose a plan and quote the first phase.</p>',
+                    ]],
                     ['type' => 'faq', 'data' => [
                         'eyebrow' => 'Web Apps FAQ',
                         'heading' => 'Common questions about custom web apps',
@@ -893,6 +978,23 @@ class PageSeeder extends Seeder
                             ['icon' => 'bolt', 'title' => 'Webhooks & Automation', 'text' => 'Trigger actions automatically the moment something happens in a tool.'],
                             ['icon' => 'shield', 'title' => 'Reliable & Monitored', 'text' => 'Error handling, retries and alerts so integrations keep running smoothly.'],
                         ],
+                    ]],
+                    ['type' => 'features', 'data' => [
+                        'eyebrow' => 'How It Works',
+                        'heading' => 'Connected systems, in four steps',
+                        'items' => [
+                            ['icon' => 'search', 'title' => '1. Map your systems', 'text' => 'We list the tools you use and the data that should flow between them, and where it breaks today.'],
+                            ['icon' => 'target', 'title' => '2. Plan the integration', 'text' => 'We design how each system connects, what syncs and how often, and agree a fixed price up front.'],
+                            ['icon' => 'code', 'title' => '3. Build & connect', 'text' => 'We build the integration, migrate data safely where needed and test it thoroughly on real records.'],
+                            ['icon' => 'shield', 'title' => '4. Monitor & maintain', 'text' => 'We add error handling, retries and alerts, and keep integrations running as your software updates.'],
+                        ],
+                    ]],
+                    ['type' => 'richtext', 'data' => [
+                        'eyebrow' => 'Why Integrate',
+                        'heading' => 'Stop being the glue between your apps',
+                        'width' => 'normal',
+                        'body' => '<p>Every tool you add solves one problem and quietly creates another: another place data lives, another login, another export to copy somewhere else. When your website, CRM, payments, shipping and accounting do not talk to each other, your team becomes the integration — re-typing the same information, making avoidable mistakes and losing hours a week. API integration connects those systems so data moves between them automatically and everything stays in sync.</p>'
+                            .'<p>Integration is the backbone of a business that runs smoothly, so it pairs naturally with <a href="/business-automation">workflow automation</a>, a connected <a href="/crm-development">CRM</a> and, when off-the-shelf tools fall short, a <a href="/custom-web-applications">custom web application</a> to tie it all together. <a href="/contact">Tell us which tools you want connected</a> and we will propose the integration and a price.</p>',
                     ]],
                     ['type' => 'faq', 'data' => [
                         'eyebrow' => 'Integration FAQ',
