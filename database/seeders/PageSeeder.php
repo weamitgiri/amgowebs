@@ -57,7 +57,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'Professional, affordable websites for growing businesses — fixed pricing, fast delivery, full ownership.',
                 'seo' => [
                     'title' => 'Professional Websites at Affordable Prices',
-                    'description' => 'Get a professionally designed, mobile-ready website from $199. Fixed one-time pricing, fast delivery, SEO-ready, full ownership. Serving businesses worldwide — in every country.',
+                    'description' => 'Get a professionally designed, mobile-ready website from $199. Fixed one-time pricing, fast delivery, SEO-ready and full ownership — for businesses worldwide.',
                     'focus_keyword' => 'affordable website design',
                 ],
                 'sections' => [
@@ -111,7 +111,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'We build professional, affordable websites for small businesses worldwide — with transparent pricing and no jargon.',
                 'seo' => [
                     'title' => 'About Us — Affordable Website Design Agency',
-                    'description' => 'Learn who we are: a remote-first web design studio helping small businesses around the world launch professional websites at honest, fixed prices — in any country.',
+                    'description' => 'Learn who we are: a remote-first web design studio helping small businesses worldwide launch professional websites at honest, fixed prices.',
                     'focus_keyword' => 'affordable web design agency',
                 ],
                 'sections' => [
@@ -174,7 +174,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'Web design, development, e-commerce, SEO, business automation, AI agents, CRM, WhatsApp and custom web apps — everything to launch and grow online.',
                 'seo' => [
                     'title' => 'Web Design, Development, Automation, AI & SEO Services',
-                    'description' => 'Professional website design, development, e-commerce, SEO, business automation, AI agents and chatbots, CRM, WhatsApp omnichannel and custom web apps — for businesses worldwide at affordable prices.',
+                    'description' => 'Website design, development, e-commerce, SEO, automation, AI agents, CRM, WhatsApp and custom web apps for businesses worldwide — at affordable prices.',
                     'focus_keyword' => 'web design and development services',
                 ],
                 'sections' => [
@@ -232,7 +232,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'Websites tailored to your industry — from restaurants and clinics to trades, startups and online stores, anywhere in the world.',
                 'seo' => [
                     'title' => 'Industries We Serve — Website Design for Every Business',
-                    'description' => 'Affordable, professional websites tailored to your industry: restaurants, clinics, trades, consultants, startups, online stores, real estate and nonprofits — for businesses worldwide.',
+                    'description' => 'Affordable websites tailored to your industry — restaurants, clinics, trades, consultants, startups, online stores, real estate and nonprofits worldwide.',
                     'focus_keyword' => 'website design for small business industries',
                 ],
                 'sections' => [
@@ -286,7 +286,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'A clear four-step process — from your first enquiry to launch and beyond, with a free 15-minute review call.',
                 'seo' => [
                     'title' => 'How It Works — Our Website Design Process',
-                    'description' => 'See our simple four-step website process: submit requirements, a free 15-minute review call, design and build, then launch and support. Clear timelines and fixed pricing throughout.',
+                    'description' => 'Our simple four-step website process: submit requirements, a free 15-minute review call, design and build, then launch and support. Fixed pricing throughout.',
                     'focus_keyword' => 'website design process',
                 ],
                 'sections' => [
@@ -332,7 +332,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'Answers to the most common questions about pricing, timelines, ownership, hosting, SEO and support.',
                 'seo' => [
                     'title' => 'Frequently Asked Questions About Our Websites',
-                    'description' => 'Clear answers on website pricing, delivery times, ownership, hosting and domains, SEO, revisions, payments and support — everything you need before getting started.',
+                    'description' => 'Clear answers on website pricing, delivery times, ownership, hosting, domains, SEO, revisions, payments and support — all you need before getting started.',
                     'focus_keyword' => 'website design FAQ',
                 ],
                 'sections' => [
@@ -577,7 +577,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'The on-page and technical SEO foundations that help your website get found on Google — set up properly from day one.',
                 'seo' => [
                     'title' => 'On-Page & Technical SEO Services for Small Business',
-                    'description' => 'On-page and technical SEO for small-business websites: titles, meta, clean structure, schema, speed and sitemaps — the foundations that help Google find and understand you.',
+                    'description' => 'On-page and technical SEO for small-business websites: titles, meta, clean structure, schema, speed and sitemaps that help Google find and rank you.',
                     'focus_keyword' => 'on-page SEO services',
                 ],
                 'sections' => [
@@ -1022,7 +1022,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'The range of websites we design and build — and exactly what goes into every project.',
                 'seo' => [
                     'title' => 'Our Work — Website Design Portfolio & Examples',
-                    'description' => 'See the kind of websites we design and build — business sites, online stores, redesigns, booking and landing pages — and what goes into every project. Fixed pricing, full ownership.',
+                    'description' => 'See the kind of websites we design and build — business sites, online stores, redesigns, booking and landing pages. Fixed pricing, full ownership.',
                     'focus_keyword' => 'web design portfolio',
                 ],
                 'sections' => [
@@ -1092,7 +1092,7 @@ class PageSeeder extends Seeder
                 'excerpt' => 'Transparent, affordable website packages from $199. Compare Starter, Business, Premium and Custom plans.',
                 'seo' => [
                     'title' => 'Website Pricing & Packages from $199',
-                    'description' => 'Affordable, transparent website packages starting at $199 one-time. Compare Starter, Business, Premium and Custom plans — fixed pricing, no monthly lock-in, full ownership.',
+                    'description' => 'Affordable website packages from $199 one-time. Compare Starter, Business, Premium and Custom plans — fixed pricing, no monthly lock-in, full ownership.',
                     'focus_keyword' => 'website design packages pricing',
                 ],
                 'sections' => [
