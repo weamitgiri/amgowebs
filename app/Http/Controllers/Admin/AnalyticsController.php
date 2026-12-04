@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Visit;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\View\View;
 
 class AnalyticsController extends Controller
@@ -13,6 +14,26 @@ class AnalyticsController extends Controller
     {
         $days = (int) $request->query('days', 30);
         $days = in_array($days, [7, 30, 90, 365], true) ? $days : 30;
+
+        // The visit-tracking table is created by a migration. If it hasn't been
+        // run on this server yet, show an empty state with guidance instead of a
+        // 500, so the admin panel never breaks over a pending migration.
+        if (! Schema::hasTable('visits')) {
+            return view('admin.analytics.index', [
+                'days' => $days,
+                'total' => 0,
+                'unique' => 0,
+                'countries' => collect(),
+                'maxCountryHits' => 1,
+                'pages' => collect(),
+                'devices' => collect(),
+                'referrers' => collect(),
+                'daily' => collect(),
+                'targets' => ['US', 'GB', 'AU', 'NZ', 'CA'],
+                'setupNeeded' => true,
+            ]);
+        }
+
         $since = now()->subDays($days);
         $base = fn () => Visit::where('created_at', '>=', $since);
 

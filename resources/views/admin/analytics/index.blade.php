@@ -13,6 +13,13 @@
 @endphp
 
 @section('content')
+    @if ($setupNeeded ?? false)
+        <div class="mb-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">
+            <p class="font-semibold">Visitor tracking isn’t set up on this server yet</p>
+            <p class="mt-1">The analytics table hasn’t been created. Run <code class="rounded bg-amber-100 px-1.5 py-0.5 font-mono">php artisan migrate --force</code> on the server once, then reload this page to start seeing visitor data.</p>
+        </div>
+    @endif
+
     <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
         <p class="text-sm text-slate-500">Where your visitors come from. Privacy-friendly — no raw IPs stored.</p>
         <div class="flex gap-1 rounded-lg border border-slate-200 bg-white p-1">
